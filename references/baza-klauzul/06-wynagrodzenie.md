@@ -19,13 +19,13 @@ Modele cenowe, terminy płatności, waloryzacja, prowizje.
 
 ### Body Leasing IT (KTZR)
 
-> Wynagrodzenie Usługodawcy ustalane jest w modelu „Time & Material”, tj. jako iloczyn rzeczywiście przepracowanych godzin i stawki godzinowej określonej w Zamówieniu. Podstawą rozliczenia jest Timesheet. Brak zastrzeżeń Usługobiorcy w terminie 5 Dni Roboczych od przedłożenia uznaje się za akceptację Timesheet.
+> Wynagrodzenie Usługodawcy ustalane jest w modelu „Time & Materials”, tj. jako iloczyn rzeczywiście przepracowanych godzin i stawki godzinowej określonej w Zamówieniu. Podstawą rozliczenia jest Timesheet. Brak zastrzeżeń Usługobiorcy w terminie 5 Dni Roboczych od przedłożenia uznaje się za akceptację Timesheet.
 
 > Wynagrodzenie obejmuje wszelkie koszty Usługodawcy, w tym wynagrodzenie Specjalisty, składki i podatki oraz przeniesienie autorskich praw majątkowych.
 
 ### Umowa ramowa przewozu
 
-> Strony ustalają cenę jednostkową usługi przewozowej w wysokości [___] zł brutto. Zmiana ceny wymaga porozumienia stron. Zapłata należności nastąpi przelewem w terminie 14 dni od daty wystawienia faktury.
+> Strony ustalają cenę usługi przewozowej za [jednostkę rozliczeniową, np. jeden przejazd, kurs albo osobę w danym okresie] w wysokości [___] zł brutto, zgodnie z cennikiem stanowiącym Załącznik nr [_]. Zmiana ceny wymaga porozumienia stron. Zapłata należności nastąpi przelewem w terminie 14 dni od daty wystawienia faktury.
 
 ### Umowa ramowa współpracy prowizyjnej
 
@@ -47,7 +47,7 @@ Modele cenowe, terminy płatności, waloryzacja, prowizje.
 
 > Administratorowi Portalu przysługuje pełne wynagrodzenie prowizyjne w przypadku gdy: (a) Aukcja nie dojdzie do skutku z przyczyn leżących po stronie Użytkownika; (b) pomimo skutecznego zakończenia Aukcji Strony nie zawrą umowy będącej jej przedmiotem; (c) którakolwiek ze Stron odstąpi od umowy zawartej w wyniku Aukcji lub ją wypowie. Ciężar wykazania, że przyczyna leży po stronie Administratora, spoczywa na Użytkowniku.
 
-⚠️ Model pre-paid z brakiem pro rata jest dopuszczalny w relacji B2B — wymaga wyraźnego zastrzeżenia jak powyżej. W relacji B2C (konsument) mógłby być kwestionowany jako klauzula abuzywna (art. 3851 KC).
+⚠️ Model pre-paid z brakiem pro rata jest dopuszczalny w relacji B2B — wymaga wyraźnego zastrzeżenia jak powyżej. W relacji B2C (konsument) mógłby być kwestionowany jako klauzula abuzywna (art. 385¹ KC).
 
 ## Kwantyfikacja wsparcia i prac dodatkowych
 

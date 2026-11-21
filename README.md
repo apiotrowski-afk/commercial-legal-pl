@@ -70,7 +70,7 @@ Plus 10 gotowych workflowów do typowych zadań:
 | `cold-start-klienta.md` | Onboarding nowego klienta, wywiad na ok. 10–15 minut |
 | `weryfikacja-spojnosci-odeslan.md` | Sprawdzenie spójności odesłań § / ust. / pkt |
 | `generator-regulaminu.md` | Regulamin usług elektronicznych (u.ś.u.d.e., DSA) — najpierw pytania diagnostyczne, potem treść |
-| `konfiguracja-kancelarii.md` | Wywiad konfiguracyjny, który tworzy lokalny profil kancelarii `practice-profile.md` (plik jest w `.gitignore` i nie trafia do repozytorium) |
+| `konfiguracja-kancelarii.md` | Wywiad konfiguracyjny, który tworzy lokalny profil kancelarii `practice-profile.md` (profil jest przeznaczony do użytku lokalnego; wzorzec w `.gitignore` ma zapobiegać jego przypadkowemu dodaniu do repozytorium) |
 
 ## Testy i przykłady
 
@@ -95,7 +95,7 @@ Instalacja i szczegóły: **[github.com/apiotrowski-afk/legal-cite-pl](https://g
 - **[krs-verify](https://github.com/apiotrowski-afk/krs-verify)** — weryfikacja danych podmiotów wpisanych do KRS. Przed finalnym dokumentem skill przewiduje sprawdzenie danych stron (`verify_entity()` albo ręcznie); dla stron spoza KRS, np. przedsiębiorców z CEIDG, potrzebne jest inne źródło.
 - **[anon-legal-pl](https://github.com/apiotrowski-afk/anon-legal-pl)** — lokalna anonimizacja akt prawnych (PESEL/NIP, sygnatury) na bazie Presidio.
 - **[kancelaria-dms](https://github.com/apiotrowski-afk/kancelaria-dms)** — DMS/CRM dla kancelarii (Google Workspace).
-- **[okf-legal](https://github.com/apiotrowski-afk/okf-legal)** — profil prawniczy nad Open Knowledge Format (Google): jednostka pod-dokumentowa „racja kierunkowa", relacje typowane z kierunkiem, reguły anty-halucynacyjne. Struktura klauzul tego skilla (frontmatter, `risk-level`, `mandatory-for`) jest jednym z dwóch niezależnych systemów, z których profil został zdestylowany.
+- **[okf-legal](https://github.com/apiotrowski-afk/okf-legal)** — profil prawniczy nad Open Knowledge Format (Google): jednostka pod-dokumentowa „racja kierunkowa", relacje typowane z kierunkiem, reguły anty-halucynacyjne. Struktura klauzul tego skilla (frontmatter, `risk_level`, `mandatory_for`) jest jednym z dwóch niezależnych systemów, z których profil został zdestylowany.
 
 ## Dla kogo
 

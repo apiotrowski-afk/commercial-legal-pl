@@ -51,8 +51,14 @@ Stosowany gdy wykonawca/specjalista jest delegowany do wykonywania pracy w miejs
 
 > W celu umożliwienia [Korzystającemu] należytej realizacji przedmiotu Umowy głównej [Udostępniający] przyznaje [Korzystającemu], na czas trwania Umowy głównej, nieodpłatne udostępnienie do używania [opis lokalu / powierzchni / pomieszczeń] położonego pod adresem [___].
 
-### Udostępnienie lokalu — charakter prawny (nie najem, nie ustawa lokatorów)
+### Udostępnienie lokalu — charakter prawny (użyczenie, nie najem)
 
-> Udostępnienie lokalu [Korzystającemu] na mocy niniejszej Umowy nie stanowi umowy najmu ani dzierżawy w rozumieniu przepisów Kodeksu cywilnego ani nie podlega przepisom ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (t.j. Dz. U. z 2023 r. poz. 725 ze zm.). Stosunek prawny łączący Strony jest stosunkiem nieodpłatnego udostępnienia lokalu do używania, nierozerwalnie związanym z Umową główną i uzależnionym od jej trwania. [Korzystający] nie nabywa żadnych praw do lokalu ani znajdujących się w nim rzeczy, poza prawem do ich nieodpłatnego używania zgodnie z przeznaczeniem przez czas trwania Umowy głównej.
+> Udostępnienie lokalu [Korzystającemu] następuje nieodpłatnie, wyłącznie w celu wykonywania Umowy głównej i na czas jej trwania. Strony nie zawierają umowy najmu ani dzierżawy; do udostępnienia stosuje się przepisy o użyczeniu (art. 710 i n. KC). [Korzystający] nie nabywa żadnych praw do lokalu ani znajdujących się w nim rzeczy, poza prawem do ich nieodpłatnego używania zgodnie z przeznaczeniem. Po rozwiązaniu lub wygaśnięciu Umowy głównej [Korzystający] wyda lokal w terminie [___] dni.
 
-⚠️ Wyraźne wyłączenie reżimu najmu (art. 659 KC) i ochrony lokatorskiej eliminuje ryzyko roszczeń o przedłużenie pobytu po zakończeniu umowy głównej. Konstrukcja skuteczna pod warunkiem że: (a) udostępnienie jest rzeczywiście nieodpłatne i (b) jest powiązane funkcjonalnie z umową główną — inaczej sąd może przekwalifikować na najem. Uwaga: stosunek ten kwalifikuje się jako użyczenie (art. 710 KC) — implikuje art. 716 KC (żądanie natychmiastowego zwrotu przy zajściu nieprzewidzianych okoliczności po stronie użyczającego).
+⚠️ Nazwa umowy nie przesądza o jej kwalifikacji. Zapis ogranicza ryzyko przekwalifikowania na najem (art. 659 KC), o ile udostępnienie jest rzeczywiście nieodpłatne i funkcjonalnie związane z umową główną. **Nie wyłącza natomiast ustawy o ochronie praw lokatorów** (t.j. Dz. U. z 2023 r. poz. 725): lokatorem jest także osoba używająca lokalu na podstawie innego tytułu niż własność, więc również biorący w użyczenie (art. 2 ust. 1 pkt 1 u.o.p.l.). Rozstrzyga sposób korzystania:
+
+- **lokal roboczy** (biuro, warsztat, magazyn): ustawa nie ma zastosowania, bo nie jest to lokal służący zaspokajaniu potrzeb mieszkaniowych (art. 2 ust. 1 pkt 4 u.o.p.l.);
+- **zakwaterowanie w mieszkaniu**: trzeba liczyć się z ochroną przy opróżnianiu lokalu, m.in. z art. 1046 § 4 KPC i zakazem wykonywania eksmisji od 1 listopada do 31 marca bez wskazania lokalu (art. 16 u.o.p.l.);
+- **nocleg w hotelu lub innym obiekcie krótkotrwałego pobytu**: ustawa go nie obejmuje (art. 2 ust. 1 pkt 4 u.o.p.l.); przy delegowaniu to zwykle bezpieczniejsza forma niż udostępnienie mieszkania.
+
+Użyczający może żądać zwrotu przed terminem, jeżeli lokal stanie się mu potrzebny z powodów nieprzewidzianych przy zawarciu umowy (art. 716 KC).

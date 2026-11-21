@@ -25,4 +25,8 @@ timestamp: 2026-06-27
 
 ### Udostępnienie lokalu
 
-> W razie braku opróżnienia lokalu Zleceniodawca jest uprawniony do opróżnienia lokalu na koszt i ryzyko Zleceniobiorcy. Zleceniobiorca jest zobowiązany do odebrania rzeczy w terminie 7 dni — w razie braku wykonania Zleceniodawca jest uprawniony do utylizacji rzeczy.
+> Najpóźniej w dniu zakończenia Umowy głównej Zleceniobiorca zabierze z lokalu wniesione rzeczy i wyda lokal Zleceniodawcy w stanie niepogorszonym, z uwzględnieniem zużycia wynikającego z prawidłowego używania. Wydanie lokalu Strony potwierdzą protokołem zdawczo-odbiorczym.
+
+> Jeżeli po wydaniu lokalu pozostaną w nim rzeczy Zleceniobiorcy, Zleceniodawca wezwie go do ich odbioru w terminie [___] dni, wskazując miejsce i godziny odbioru. Do czasu odbioru Zleceniodawca przechowuje rzeczy na koszt Zleceniobiorcy.
+
+⚠️ Umowa nie daje prawa do samodzielnego usunięcia korzystającego z lokalu ani do rozporządzenia jego rzeczami. Nie wolno samowolnie naruszać posiadania (art. 342 KC), a naruszenie rodzi roszczenie o przywrócenie stanu poprzedniego (art. 344 KC). Rzecz nieodebrana w terminie nie staje się przez to porzucona, bo porzucenie wymaga zamiaru wyzbycia się własności (art. 180 KC). Gdy korzystający nie wydaje lokalu, drogą jest powództwo o wydanie i egzekucja (art. 1046 KPC). Przy lokalu mieszkalnym dochodzi ochrona z ustawy o ochronie praw lokatorów, zob. komentarz w [04-przedmiot-umowy.md](04-przedmiot-umowy.md#udostępnienie-lokalu--charakter-prawny-użyczenie-nie-najem).

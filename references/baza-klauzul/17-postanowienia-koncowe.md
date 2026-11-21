@@ -57,7 +57,7 @@ Prawo właściwe, właściwość sądu, forma zmian, klauzula salwatoryjna, cesj
 
 > Administrator jest uprawniony do jednostronnej zmiany Regulaminu. Zmieniony Regulamin wchodzi w życie w terminie [___] dni od dnia ogłoszenia zmian w odpowiedniej sekcji Portalu. Administrator informuje Użytkowników o zmianach wiadomością e-mail na adres wskazany przy rejestracji. Zmiana wysokości opłat abonamentowych nie dotyczy Abonamentów już opłaconych przez Użytkowników.
 
-⚠️ Drafting note: nie stosować wymogu formy pisemnej pod rygorem nieważności dla zmian Regulaminu (§ 9 ust. 2 klasycznego wzorca) — wewnętrznie sprzeczne z prawem do jednostronnej zmiany. Dla B2B standardem jest [___]-dniowy okres wyprzedzenia z ogłoszeniem online. Dla relacji B2C stosuje się art. 384¹ KC: zmiana wzorca umownego wymaga pozostawienia konsumentowi „właściwego terminu" na wypowiedzenie umowy — art. 384¹ KC nie wskazuje minimalnej liczby dni; praktyka UOKIK i orzecznictwo wskazują na co najmniej 14 dni, rynkowym standardem jest 30 dni.
+⚠️ Drafting note: nie stosować wymogu formy pisemnej pod rygorem nieważności dla zmian Regulaminu — wewnętrznie sprzeczne z prawem do jednostronnej zmiany. Dla B2B standardem jest [___]-dniowy okres wyprzedzenia z ogłoszeniem online. Dla relacji B2C stosuje się art. 384¹ KC: zmiana wzorca umownego wymaga pozostawienia konsumentowi „właściwego terminu" na wypowiedzenie umowy — art. 384¹ KC nie wskazuje minimalnej liczby dni; praktyka UOKIK i orzecznictwo wskazują na co najmniej 14 dni, rynkowym standardem jest 30 dni.
 
 ## ⭐ Zasada KTZR — doręczenia z rygorem skuteczności
 

@@ -12,9 +12,9 @@ Fikcyjne dokumenty do testowania skilla bez angażowania danych klientów.
 
 ## Jak używać
 
-1. Wklej zawartość pliku (bez bloku ostrzeżenia) do sesji z Claude ze skillem.
+1. Wklej do sesji z Claude ze skillem samą umowę: bez bloku ostrzeżenia na początku i bez „Wskazówki dla testera” na końcu pliku. Inaczej model dostaje gotowe odpowiedzi.
 2. Poproś o: triage, pełną analizę, audyt ryzyk lub konkretny workflow.
-3. Porównaj wynik z listą ryzyk w stopce pliku — to twój benchmark.
+3. Porównaj wynik ze „Wskazówką dla testera” w stopce pliku — to twój benchmark.
 
 Dokumenty celowo zawierają luki typowe dla umów „z internetu" lub pierwszych szkiców bez nadzoru prawnego. Skill powinien je wychwycić.
 
@@ -22,4 +22,4 @@ Dokumenty celowo zawierają luki typowe dla umów „z internetu" lub pierwszych
 
 - Wszystkie dane (nazwy, KRS, NIP, osoby) są **zmyślone** — nie używaj ich w prawdziwych dokumentach.
 - Zamiast numerów KRS są jawne znaczniki `[KRS-TEST-n]` — prawdziwe numery KRS są nadawane po kolei, więc żaden „zmyślony” numer nie gwarantuje, że nie należy do istniejącego podmiotu.
-- Plik możesz edytować aby testować skill na konkretnych konfiguracjach klauzul.
+- Plik możesz edytować, aby testować skill na konkretnych konfiguracjach klauzul.
