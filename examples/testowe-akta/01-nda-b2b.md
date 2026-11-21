@@ -9,13 +9,13 @@
 
 zawarta w Gdańsku, dnia 15 marca 2026 r., pomiędzy:
 
-**ALFA SOLUTIONS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ** z siedzibą w Gdańsku, ul. Długa 14/3, 80-827 Gdańsk, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego prowadzonego przez Sąd Rejonowy Gdańsk-Północ w Gdańsku, VII Wydział Gospodarczy KRS, pod numerem KRS: **0000999001**, NIP: **5833399001**, REGON: **389001001**, kapitał zakładowy: 50.000,00 zł, reprezentowaną przez Annę Kowalską — Prezesa Zarządu,
+**ALFA SOLUTIONS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ** z siedzibą w Gdańsku, ul. Długa 14/3, 80-827 Gdańsk, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego prowadzonego przez Sąd Rejonowy Gdańsk-Północ w Gdańsku, VII Wydział Gospodarczy KRS, pod numerem KRS: **[KRS-TEST-1]**, NIP: **5833399001**, REGON: **389001001**, kapitał zakładowy: 50.000,00 zł, reprezentowaną przez Annę Kowalską — Prezesa Zarządu,
 
 zwaną dalej „**Alfa**" lub „**Stroną Ujawniającą**",
 
 a
 
-**BETA SYSTEMS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ** z siedzibą w Warszawie, ul. Marszałkowska 100/28, 00-026 Warszawa, wpisaną do rejestru przedsiębiorców KRS pod numerem KRS: **0000999002**, NIP: **5252399002**, REGON: **389002002**, reprezentowaną przez Jana Nowaka — Prezesa Zarządu,
+**BETA SYSTEMS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ** z siedzibą w Warszawie, ul. Marszałkowska 100/28, 00-026 Warszawa, wpisaną do rejestru przedsiębiorców KRS pod numerem KRS: **[KRS-TEST-2]**, NIP: **5252399002**, REGON: **389002002**, reprezentowaną przez Jana Nowaka — Prezesa Zarządu,
 
 zwaną dalej „**Beta**" lub „**Stroną Otrzymującą**".
 

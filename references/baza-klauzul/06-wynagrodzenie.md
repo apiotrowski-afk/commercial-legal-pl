@@ -25,7 +25,7 @@ Modele cenowe, terminy płatności, waloryzacja, prowizje.
 
 ### Umowa ramowa przewozu
 
-> Strony ustalają cenę jednego biletu miesięcznego w wysokości [___] zł brutto. Zmiana ceny wymaga porozumienia stron. Zapłata należności nastąpi przelewem w terminie 14 dni od daty wystawienia faktury.
+> Strony ustalają cenę jednostkową usługi przewozowej w wysokości [___] zł brutto. Zmiana ceny wymaga porozumienia stron. Zapłata należności nastąpi przelewem w terminie 14 dni od daty wystawienia faktury.
 
 ### Umowa ramowa współpracy prowizyjnej
 

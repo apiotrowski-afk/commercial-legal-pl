@@ -35,7 +35,7 @@ Brak limitu odpowiedzialności (= nieograniczona). Asymetryczny cap (tylko jedna
 
 > Zamawiający nie ponosi odpowiedzialności za ewentualną szkodę, którą może wyrządzić Pasażer Przewoźnikowi w zw. z realizacją umowy.
 
-### Przydział kwaterunkowy
+### Udostępnienie lokalu
 
 > Zleceniobiorca ponosi pełną odpowiedzialność za wszelkie szkody powstałe w lokalu z jego winy, winy osób, którym umożliwił przebywanie w lokalu. Zleceniodawca nie ponosi żadnej odpowiedzialności za rzeczy Zleceniobiorcy wniesione do lokalu.
 

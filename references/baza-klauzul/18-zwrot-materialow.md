@@ -23,6 +23,6 @@ timestamp: 2026-06-27
 
 > Zleceniobiorcy nie przysługuje prawo zatrzymania dokumentacji Zleceniodawcy z jakiegokolwiek tytułu, w tym w szczególności z tytułu ewentualnych zaległości w płatności wynagrodzenia.
 
-### Przydział kwaterunkowy
+### Udostępnienie lokalu
 
 > W razie braku opróżnienia lokalu Zleceniodawca jest uprawniony do opróżnienia lokalu na koszt i ryzyko Zleceniobiorcy. Zleceniobiorca jest zobowiązany do odebrania rzeczy w terminie 7 dni — w razie braku wykonania Zleceniodawca jest uprawniony do utylizacji rzeczy.

@@ -31,7 +31,7 @@ Ogólnikowy opis typu „usługi informatyczne” bez konkretyzacji. Brak wskaza
 
 ### Umowa ramowa przewozu
 
-> Niniejsza umowa ramowa określa zasady współpracy Stron w zakresie świadczenia przez Przewoźnika na rzecz Zamawiającego usług przewozowych w oparciu o usługę „biletu miesięcznego” – zgodnie z Regulaminem Przewozów.
+> Niniejsza umowa ramowa określa zasady współpracy Stron w zakresie świadczenia przez Przewoźnika na rzecz Zamawiającego usług przewozowych na warunkach określonych w Regulaminie Przewozów i w zamówieniach składanych na podstawie niniejszej umowy.
 
 ### Umowa o usługi księgowe
 

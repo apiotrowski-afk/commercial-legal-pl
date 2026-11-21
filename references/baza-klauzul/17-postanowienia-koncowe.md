@@ -29,7 +29,7 @@ Prawo właściwe, właściwość sądu, forma zmian, klauzula salwatoryjna, cesj
 
 > W sprawach nieuregulowanych niniejszą Umową mają zastosowanie przepisy Kodeksu cywilnego, w szczególności art. 509 i następne.
 
-⚠️ Klauzula `W sprawach nieuregulowanych` powtarza normę KC obowiązującą z mocy prawa — jest zbędna. W nowych umowach używaj zamiast niej: `Umowa podlega prawu polskiemu.` (szczególnie gdy umowa ma element transgraniczny). Oryginał zawierał błąd ortograficzny: `Kodeksu Cywilnego` → `Kodeksu cywilnego`.
+⚠️ Klauzula `W sprawach nieuregulowanych` powtarza normę KC obowiązującą z mocy prawa — jest zbędna. W nowych umowach używaj zamiast niej: `Umowa podlega prawu polskiemu.` (szczególnie gdy umowa ma element transgraniczny). Pisownia: `Kodeksu cywilnego` (małą literą).
 
 ### Umowa rezerwacyjna (nieruchomości)
 
@@ -45,7 +45,7 @@ Prawo właściwe, właściwość sądu, forma zmian, klauzula salwatoryjna, cesj
 
 > Umowa została sporządzona w dwóch jednobrzmiących egzemplarzach w formie pisemnej, po jednym dla każdej ze Stron. Za wyraźną pisemną zgodą obu Stron, Umowa może być również zawarta w formie elektronicznej z wykorzystaniem kwalifikowanego podpisu elektronicznego.
 
-### Przydział kwaterunkowy
+### Udostępnienie lokalu
 
 > W przypadku wystąpienia sporu sądowego właściwy do rozpoznania sprawy będzie Sąd ustalony według siedziby Zleceniodawcy.
 

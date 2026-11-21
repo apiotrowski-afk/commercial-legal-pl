@@ -21,5 +21,5 @@ Dokumenty celowo zawierają luki typowe dla umów „z internetu" lub pierwszych
 ## Zasady
 
 - Wszystkie dane (nazwy, KRS, NIP, osoby) są **zmyślone** — nie używaj ich w prawdziwych dokumentach.
-- Numery KRS zaczynają się od `0000999` — poza zakresem prawdziwych wpisów.
+- Zamiast numerów KRS są jawne znaczniki `[KRS-TEST-n]` — prawdziwe numery KRS są nadawane po kolei, więc żaden „zmyślony” numer nie gwarantuje, że nie należy do istniejącego podmiotu.
 - Plik możesz edytować aby testować skill na konkretnych konfiguracjach klauzul.

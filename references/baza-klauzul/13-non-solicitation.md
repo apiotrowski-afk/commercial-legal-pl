@@ -51,6 +51,6 @@ Brak klauzuli non-solicitation w umowie body leasing (=brak ochrony biznesu). Za
 
 > Wykonawca zobowiązuje się, przez okres [___] lat od daty zakończenia Umowy, do powstrzymania się od jakichkolwiek działań polegających na nakłanianiu pracowników, współpracowników (B2B), klientów oraz kontrahentów Zamawiającego do rozwiązania umów z Zamawiającym lub nawiązania współpracy z Wykonawcą lub podmiotami z nim powiązanymi.
 
-### Miesięczne oświadczenie o przestrzeganiu zakazu (compliance IT)
+### Okresowe oświadczenie o przestrzeganiu zakazu (compliance IT)
 
-> Wykonawca składa Zamawiającemu pisemne Miesięczne Oświadczenie o przestrzeganiu zakazu konkurencji do [___] dnia każdego miesiąca za miesiąc poprzedni. Niezłożenie oświadczenia w terminie lub złożenie oświadczenia niezgodnego z prawdą uprawnia Zamawiającego do: wstrzymania wynagrodzenia do czasu złożenia prawidłowego oświadczenia oraz — w przypadku nieprawdy — do rozwiązania Umowy ze skutkiem natychmiastowym z winy Wykonawcy i naliczenia kary umownej.
+> Wykonawca składa Zamawiającemu pisemne oświadczenie o przestrzeganiu zakazu konkurencji za każdy okres rozliczeniowy, w terminie [___] dni od jego zakończenia. Niezłożenie oświadczenia w terminie lub złożenie oświadczenia niezgodnego z prawdą uprawnia Zamawiającego do: wstrzymania wynagrodzenia do czasu złożenia prawidłowego oświadczenia oraz — w przypadku nieprawdy — do rozwiązania Umowy ze skutkiem natychmiastowym z winy Wykonawcy i naliczenia kary umownej.

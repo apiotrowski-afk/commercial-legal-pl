@@ -32,7 +32,7 @@
 
 ### 2. Cap kwotowy / procentowy — co mówi SN
 
-Sąd Najwyższy w **wyroku z 15.03.2023 r., II CSKP 1106/22** (OSNC 2023/11/111) — kluczowy dla naszej sprawy:
+Sąd Najwyższy w **wyroku z 15.03.2023 r., II CSKP 1106/22** (OSNC 2023/11/111):
 
 - Akceptuje **co do zasady możliwość umownego ograniczenia odpowiedzialności dłużnika**
 - Wskazuje, że zakres dopuszczalnego "złagodzenia" wyznacza **art. 473 § 2 KC**
