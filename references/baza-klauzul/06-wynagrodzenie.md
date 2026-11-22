@@ -43,11 +43,11 @@ Modele cenowe, terminy płatności, waloryzacja, prowizje.
 
 > Zryczałtowane opłaty abonamentowe pobierane są z góry od Użytkownika za dany miesiąc kalendarzowy, przed uzyskaniem dostępu do zasobów Portalu — na podstawie faktury VAT wystawionej przez Administratora. Użytkownik uzyskuje dostęp od pierwszego do ostatniego dnia miesiąca, w którym nastąpił zakup Abonamentu; w przypadku zakupu w trakcie miesiąca dostęp przysługuje wyłącznie do końca tego miesiąca bez prawa do proporcjonalnego zwrotu.
 
+⚠️ W profesjonalnej relacji B2B można co do zasady ustalić ryczałtową opłatę za rozpoczęty miesiąc bez proporcjonalnego zwrotu; wymaga to wyraźnego zastrzeżenia, jak w klauzuli powyżej. Osobno trzeba uregulować rozliczenia przy niewykonaniu usługi z przyczyn leżących po stronie Administratora i przy zakończeniu umowy. W umowach z konsumentami oraz z przedsiębiorcami będącymi osobami fizycznymi, o których mowa w art. 385⁵ KC, postanowienie wymaga oceny pod kątem abuzywności (art. 385¹ KC).
+
 ### Platforma aukcyjna — prowizja zachowana przy niewykonaniu transakcji
 
 > Administratorowi Portalu przysługuje pełne wynagrodzenie prowizyjne w przypadku gdy: (a) Aukcja nie dojdzie do skutku z przyczyn leżących po stronie Użytkownika; (b) pomimo skutecznego zakończenia Aukcji Strony nie zawrą umowy będącej jej przedmiotem; (c) którakolwiek ze Stron odstąpi od umowy zawartej w wyniku Aukcji lub ją wypowie. Ciężar wykazania, że przyczyna leży po stronie Administratora, spoczywa na Użytkowniku.
-
-⚠️ W profesjonalnej relacji B2B można co do zasady ustalić ryczałtową opłatę za rozpoczęty miesiąc bez proporcjonalnego zwrotu; wymaga to wyraźnego zastrzeżenia jak powyżej. Osobno trzeba uregulować rozliczenia przy niewykonaniu usługi z przyczyn leżących po stronie Administratora i przy zakończeniu umowy. W umowach z konsumentami oraz z przedsiębiorcami będącymi osobami fizycznymi, o których mowa w art. 385⁵ KC, postanowienie wymaga oceny pod kątem abuzywności (art. 385¹ KC).
 
 ## Kwantyfikacja wsparcia i prac dodatkowych
 

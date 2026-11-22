@@ -53,7 +53,9 @@ Stosowany gdy wykonawca/specjalista jest delegowany do wykonywania pracy w miejs
 
 ### Udostępnienie lokalu — charakter prawny (użyczenie, nie najem)
 
-> Udostępnienie lokalu [Korzystającemu] następuje nieodpłatnie, wyłącznie w celu wykonywania Umowy głównej i na czas jej trwania. Strony nie zawierają umowy najmu ani dzierżawy; do udostępnienia stosuje się przepisy o użyczeniu (art. 710 i n. KC). [Korzystający] nie nabywa żadnych praw do lokalu ani znajdujących się w nim rzeczy, poza prawem do ich nieodpłatnego używania zgodnie z przeznaczeniem. Termin i sposób wydania lokalu po zakończeniu Umowy głównej określa § [___] (zob. klauzulę zwrotu lokalu w [18-zwrot-materialow.md](18-zwrot-materialow.md#udostępnienie-lokalu)).
+> Udostępnienie lokalu [Korzystającemu] następuje nieodpłatnie, wyłącznie w celu wykonywania Umowy głównej i na czas jej trwania. Strony nie zawierają umowy najmu ani dzierżawy; do udostępnienia stosuje się przepisy o użyczeniu (art. 710 i n. KC). [Korzystający] nie nabywa żadnych praw do lokalu ani znajdujących się w nim rzeczy, poza prawem do ich nieodpłatnego używania zgodnie z przeznaczeniem. Termin i sposób wydania lokalu po zakończeniu Umowy głównej określa § [___].
+
+Do § [___] użyj klauzuli zwrotu lokalu z [18-zwrot-materialow.md](18-zwrot-materialow.md#udostępnienie-lokalu).
 
 ⚠️ Nazwa umowy nie przesądza o jej kwalifikacji. Zapis ogranicza ryzyko przekwalifikowania na najem (art. 659 KC), o ile udostępnienie jest rzeczywiście nieodpłatne i funkcjonalnie związane z umową główną. **Nie wyłącza natomiast ustawy o ochronie praw lokatorów** (t.j. Dz. U. z 2023 r. poz. 725): lokatorem jest także osoba używająca lokalu na podstawie innego tytułu niż własność, więc również biorący w użyczenie (art. 2 ust. 1 pkt 1 u.o.p.l.). Rozstrzyga sposób korzystania:
 
