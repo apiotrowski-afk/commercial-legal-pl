@@ -47,7 +47,7 @@ Modele cenowe, terminy płatności, waloryzacja, prowizje.
 
 > Administratorowi Portalu przysługuje pełne wynagrodzenie prowizyjne w przypadku gdy: (a) Aukcja nie dojdzie do skutku z przyczyn leżących po stronie Użytkownika; (b) pomimo skutecznego zakończenia Aukcji Strony nie zawrą umowy będącej jej przedmiotem; (c) którakolwiek ze Stron odstąpi od umowy zawartej w wyniku Aukcji lub ją wypowie. Ciężar wykazania, że przyczyna leży po stronie Administratora, spoczywa na Użytkowniku.
 
-⚠️ Model pre-paid z brakiem pro rata jest dopuszczalny w relacji B2B — wymaga wyraźnego zastrzeżenia jak powyżej. W relacji B2C (konsument) mógłby być kwestionowany jako klauzula abuzywna (art. 385¹ KC).
+⚠️ W profesjonalnej relacji B2B można co do zasady ustalić ryczałtową opłatę za rozpoczęty miesiąc bez proporcjonalnego zwrotu; wymaga to wyraźnego zastrzeżenia jak powyżej. Osobno trzeba uregulować rozliczenia przy niewykonaniu usługi z przyczyn leżących po stronie Administratora i przy zakończeniu umowy. W umowach z konsumentami oraz z przedsiębiorcami będącymi osobami fizycznymi, o których mowa w art. 385⁵ KC, postanowienie wymaga oceny pod kątem abuzywności (art. 385¹ KC).
 
 ## Kwantyfikacja wsparcia i prac dodatkowych
 

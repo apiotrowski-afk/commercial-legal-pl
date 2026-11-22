@@ -53,12 +53,12 @@ Stosowany gdy wykonawca/specjalista jest delegowany do wykonywania pracy w miejs
 
 ### Udostępnienie lokalu — charakter prawny (użyczenie, nie najem)
 
-> Udostępnienie lokalu [Korzystającemu] następuje nieodpłatnie, wyłącznie w celu wykonywania Umowy głównej i na czas jej trwania. Strony nie zawierają umowy najmu ani dzierżawy; do udostępnienia stosuje się przepisy o użyczeniu (art. 710 i n. KC). [Korzystający] nie nabywa żadnych praw do lokalu ani znajdujących się w nim rzeczy, poza prawem do ich nieodpłatnego używania zgodnie z przeznaczeniem. Po rozwiązaniu lub wygaśnięciu Umowy głównej [Korzystający] wyda lokal w terminie [___] dni.
+> Udostępnienie lokalu [Korzystającemu] następuje nieodpłatnie, wyłącznie w celu wykonywania Umowy głównej i na czas jej trwania. Strony nie zawierają umowy najmu ani dzierżawy; do udostępnienia stosuje się przepisy o użyczeniu (art. 710 i n. KC). [Korzystający] nie nabywa żadnych praw do lokalu ani znajdujących się w nim rzeczy, poza prawem do ich nieodpłatnego używania zgodnie z przeznaczeniem. Termin i sposób wydania lokalu po zakończeniu Umowy głównej określa § [___] (zob. klauzulę zwrotu lokalu w [18-zwrot-materialow.md](18-zwrot-materialow.md#udostępnienie-lokalu)).
 
 ⚠️ Nazwa umowy nie przesądza o jej kwalifikacji. Zapis ogranicza ryzyko przekwalifikowania na najem (art. 659 KC), o ile udostępnienie jest rzeczywiście nieodpłatne i funkcjonalnie związane z umową główną. **Nie wyłącza natomiast ustawy o ochronie praw lokatorów** (t.j. Dz. U. z 2023 r. poz. 725): lokatorem jest także osoba używająca lokalu na podstawie innego tytułu niż własność, więc również biorący w użyczenie (art. 2 ust. 1 pkt 1 u.o.p.l.). Rozstrzyga sposób korzystania:
 
 - **lokal roboczy** (biuro, warsztat, magazyn): ustawa nie ma zastosowania, bo nie jest to lokal służący zaspokajaniu potrzeb mieszkaniowych (art. 2 ust. 1 pkt 4 u.o.p.l.);
-- **zakwaterowanie w mieszkaniu**: trzeba liczyć się z ochroną przy opróżnianiu lokalu, m.in. z art. 1046 § 4 KPC i zakazem wykonywania eksmisji od 1 listopada do 31 marca bez wskazania lokalu (art. 16 u.o.p.l.);
-- **nocleg w hotelu lub innym obiekcie krótkotrwałego pobytu**: ustawa go nie obejmuje (art. 2 ust. 1 pkt 4 u.o.p.l.); przy delegowaniu to zwykle bezpieczniejsza forma niż udostępnienie mieszkania.
+- **zakwaterowanie w mieszkaniu**: trzeba ocenić ochronę lokatorską (m.in. art. 14–17 u.o.p.l.) i tryb egzekucji z art. 1046 KPC; np. wyroków nakazujących opróżnienie lokalu nie wykonuje się od 1 listopada do 31 marca, jeżeli nie wskazano lokalu do przekwaterowania (art. 16 u.o.p.l., z wyjątkami z art. 17);
+- **nocleg w obiekcie krótkotrwałego pobytu** (hotel, pensjonat): ustawa nie obejmuje pomieszczeń przeznaczonych do krótkotrwałego pobytu (art. 2 ust. 1 pkt 4 u.o.p.l.); liczy się rzeczywisty charakter zakwaterowania, nie sama nazwa obiektu. Przy delegowaniu to zwykle bezpieczniejsza forma niż udostępnienie mieszkania.
 
 Użyczający może żądać zwrotu przed terminem, jeżeli lokal stanie się mu potrzebny z powodów nieprzewidzianych przy zawarciu umowy (art. 716 KC).

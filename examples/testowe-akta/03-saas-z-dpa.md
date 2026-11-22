@@ -10,13 +10,13 @@
 
 zawarta w Gdańsku, dnia 1 maja 2026 r., pomiędzy:
 
-**ALFA SOLUTIONS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ** z siedzibą w Gdańsku, ul. Długa 14/3, 80-827 Gdańsk, KRS: **[KRS-TEST-1]**, NIP: **5833399001**, reprezentowaną przez Annę Kowalską — Prezesa Zarządu,
+**ALFA SOLUTIONS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ** z siedzibą w Gdańsku, ul. Długa 14/3, 80-827 Gdańsk, KRS: **[KRS-TEST-1]**, NIP: **[NIP-TEST-1]**, reprezentowaną przez Annę Kowalską — Prezesa Zarządu,
 
 zwaną dalej „**Dostawcą**" lub „**Podmiotem Przetwarzającym**",
 
 a
 
-**DELTA RETAIL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ** z siedzibą w Krakowie, ul. Floriańska 8/2, 31-019 Kraków, KRS: **[KRS-TEST-4]**, NIP: **6762399004**, REGON: **389004004**, reprezentowaną przez Monikę Zając — Prezesa Zarządu,
+**DELTA RETAIL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ** z siedzibą w Krakowie, ul. Floriańska 8/2, 31-019 Kraków, KRS: **[KRS-TEST-4]**, NIP: **[NIP-TEST-4]**, REGON: **[REGON-TEST-4]**, reprezentowaną przez Monikę Zając — Prezesa Zarządu,
 
 zwaną dalej „**Klientem**" lub „**Administratorem**".
 

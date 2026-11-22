@@ -9,13 +9,13 @@
 
 zawarta w Gdańsku, dnia 1 kwietnia 2026 r., pomiędzy:
 
-**ALFA SOLUTIONS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ** z siedzibą w Gdańsku, ul. Długa 14/3, 80-827 Gdańsk, KRS: **[KRS-TEST-1]**, NIP: **5833399001**, reprezentowaną przez Annę Kowalską — Prezesa Zarządu,
+**ALFA SOLUTIONS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ** z siedzibą w Gdańsku, ul. Długa 14/3, 80-827 Gdańsk, KRS: **[KRS-TEST-1]**, NIP: **[NIP-TEST-1]**, reprezentowaną przez Annę Kowalską — Prezesa Zarządu,
 
 zwaną dalej „**Dostawcą**",
 
 a
 
-**GAMMA FINANCE SPÓŁKA AKCYJNA** z siedzibą w Poznaniu, ul. Święty Marcin 22, 61-806 Poznań, KRS: **[KRS-TEST-3]**, NIP: **7822399007**, REGON: **389003003**, reprezentowaną przez Piotra Wiśniewskiego — Prezesa Zarządu oraz Katarzynę Lewandowską — Wiceprezesa Zarządu, działających łącznie,
+**GAMMA FINANCE SPÓŁKA AKCYJNA** z siedzibą w Poznaniu, ul. Święty Marcin 22, 61-806 Poznań, KRS: **[KRS-TEST-3]**, NIP: **[NIP-TEST-3]**, REGON: **[REGON-TEST-3]**, reprezentowaną przez Piotra Wiśniewskiego — Prezesa Zarządu oraz Katarzynę Lewandowską — Wiceprezesa Zarządu, działających łącznie,
 
 zwaną dalej „**Zamawiającym**".
 
