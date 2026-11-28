@@ -15,6 +15,8 @@ timestamp: 2026-06-27
 
 Słownik pojęć kluczowych eliminuje ryzyko rozbieżnych interpretacji. W umowach IT szczególnie ważne są definicje techniczne (API, środowisko produkcyjne, kod źródłowy) oraz prawne (Utwór, Informacje Poufne, Wada).
 
+Definicje do ponownego użycia (z wariantami i pułapkami) są w `references/slownik-pojec.md`; tu zostają przykłady z konkretnych typów umów.
+
 ### ⚠️ Red flags
 
 Brak definicji kluczowych terminów używanych w umowie. Definicje wewnętrznie sprzeczne. Użycie pojęć technicznych bez wyjaśnienia (np. „API”, „SLA” w umowie z nietechnicznym kontrahentem).

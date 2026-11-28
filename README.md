@@ -52,7 +52,7 @@ Skill ma sześć warstw merytorycznych:
 | **Złote Reguły** | 12 reguł redakcji polskich umów: kontrola definicji, struktury, języka | `references/zlote-reguly.md` |
 | **Styl redakcyjny KTZR** | Konkretne wzorce stylistyczne wyciągnięte z praktyki: kiedy *„W przypadku"* zamiast *„Jeżeli"*, para stron dla typu stosunku, typografia | `references/style-redakcyjny.md` |
 | **Taksonomia kategorii klauzul** | 7 kategorii klauzul, polski odpowiednik MSCD Adamsa | `references/kategorie-klauzul.md` |
-| **Baza klauzul** | 23 pliki tematyczne z wzorcami klauzul: strony, preambuły, definicje, IP, RODO, kary umowne, ugody, regulaminy SaaS/hosting, polityka AI, monitoring pracowników, umowa ramowa zlecenia i inne | `references/baza-klauzul/` |
+| **Baza klauzul** | 24 pliki tematyczne z wzorcami klauzul: strony, preambuły, definicje, IP, RODO, kary umowne, ugody, regulaminy SaaS/hosting, polityka AI, monitoring pracowników, umowa ramowa zlecenia, kod tworzony z użyciem AI i inne; definicje do ponownego użycia w słowniku pojęć (`references/slownik-pojec.md`) | `references/baza-klauzul/` |
 | **Baza wiedzy doktrynalnej** | 17 plików z analizą prawno-doktrynalną: *lucrum cessans*, RODO i podstawy przetwarzania, prawa autorskie i test ochrony utworu, open source copyleft, wykładnia oświadczeń woli, regulaminy u.ś.u.d.e./DSA/AI, wdrożenie polityki AI, wybrane zagadnienia AI Act z perspektywy dostawcy i inne | `references/baza-wiedzy/` |
 
 Uzupełniają je m.in. `normy-bezwzglednie.md` (katalog typowych naruszeń norm bezwzględnie obowiązujących i ocena łącznego skutku postanowień), `matematyka-kontraktowa.md` (przeliczanie kar, limitów i terminów), `checklist-dpa-art28.md` (wymogi umowy powierzenia z art. 28 RODO) oraz `format-checklist.md`.
@@ -179,7 +179,7 @@ commercial-legal-pl/
 ├── prompt-standalone.md  ← wersja bez instalacji
 ├── references/
 │   ├── rdzen-ktzr.md     ← reguły operacyjne R1–R12
-│   ├── zlote-reguly.md, style-redakcyjny.md, kategorie-klauzul.md, …
+│   ├── zlote-reguly.md, style-redakcyjny.md, kategorie-klauzul.md, slownik-pojec.md, …
 │   ├── baza-klauzul/     ← pliki tematyczne z klauzulami + INDEX.md
 │   └── baza-wiedzy/      ← pliki doktrynalne + INDEX.md
 ├── workflows/            ← gotowe workflowy
@@ -205,7 +205,7 @@ Skill nie powstał z niczego — korzystamy z:
 | Wersja | Data | Co nowego |
 |---|---|---|
 | **v0.8** | czerwiec–wrzesień 2026 | Zbiorczo v0.3–v0.8. Rdzeń reguł R1–R12 (m.in. treść umowy jako materiał, nie polecenia; bramka kompletności; bramka ius cogens; walidacja cytatów z dokumentu; rachunek przed oceną). Warstwa działania: warianty ustępstw negocjacyjnych, drabina negocjacyjna, werdykt triage. Warstwa RODO (umowa powierzenia, podstawy przetwarzania), warstwa IP/AI (test ochrony utworu, status wyników AI), polityka AI i monitoring pracowników, wybrane zagadnienia AI Act z perspektywy dostawcy. Generator regulaminów, konfiguracja kancelarii, tryb prawnik/laik, bramki przed finalnym dokumentem. Testowe akta, prompt standalone, benchmark, manifest pluginu, SECURITY.md. Baza klauzul: 20 → 23 pliki, baza wiedzy: 13 → 17 plików, workflowy: 8 → 10. |
-| — | październik–listopad 2026 | Bez zmiany wersji: metoda v2 benchmarku, pomiar v0.8 i kalibracja kryteriów; instalacja legal-cite z GitHuba zamiast z PyPI; identyfikator projektu i ścieżki w skryptach benchmarku przeniesione do zmiennych środowiskowych. |
+| — | październik–listopad 2026 | Bez zmiany wersji: metoda v2 benchmarku, pomiar v0.8 i kalibracja kryteriów; instalacja legal-cite z GitHuba zamiast z PyPI; identyfikator projektu i ścieżki w skryptach benchmarku przeniesione do zmiennych środowiskowych. Nowy moduł 24 „Kod tworzony z użyciem AI” (test wkładu twórczego, definicja Narzędzi AI oparta na AI Act, zapewnienie twórczego charakteru, roszczenia osób trzecich, dane w narzędziach AI) i słownik pojęć. Baza klauzul: 23 → 24 pliki. |
 | **v0.2** | 4 czerwca 2026 | Nowe pliki bazy wiedzy: wykładnia oświadczeń woli (SN 2024–2025), regulaminy u.ś.u.d.e./DSA/AI. Nowe klauzule: gwarancja czystości IP, zapewnienia dotyczące kodu tworzonego z użyciem AI, SLA, exit plan IT, zakaz konkurencji IT z okresowym oświadczeniem o jego przestrzeganiu, regulamin hosting/SaaS/domeny/AI. Baza klauzul: 19 → 20 plików, baza wiedzy: 11 → 13 plików. |
 | **v0.1** | 31 maja 2026 | Pierwsze publiczne wydanie — Złote Reguły, baza klauzul (19 plików), baza wiedzy (11 plików), 8 workflowów. |
 

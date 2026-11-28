@@ -102,6 +102,7 @@ references/
 ├── matematyka-kontraktowa.md ← policz zanim ocenisz (R12): ekspozycja, kary, daty
 ├── kategorie-klauzul.md      ← taksonomia (polski odpowiednik Adams MSCD)
 ├── legal-design.md           ← typografia i layout
+├── slownik-pojec.md          ← definicje do ponownego użycia (generator, audyt, spójność)
 ├── baza-klauzul/
 │   ├── INDEX.md              ← mapa: kategoria → plik (przeczytaj najpierw)
 │   ├── 01-oznaczenie-stron.md

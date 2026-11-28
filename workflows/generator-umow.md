@@ -62,7 +62,7 @@ Wymień również **obowiązkowe elementy** zgodnie z `essentialia-mapowanie.md`
 
 ## KROK 2/5: Planowanie struktury
 
-**Otwórz:** `references/baza-klauzul/INDEX.md`
+**Otwórz:** `references/baza-klauzul/INDEX.md` (definicje: `references/slownik-pojec.md`)
 
 Zaplanuj **strukturę umowy paragraf po paragrafie**. Format:
 
@@ -83,7 +83,7 @@ Zaplanuj **strukturę umowy paragraf po paragrafie**. Format:
    → klauzule z: `06-wynagrodzenie.md`
 
 § 5. Prawa autorskie
-   → klauzule z: `08-prawa-autorskie-ip.md`
+   → klauzule z: `08-prawa-autorskie-ip.md`; przy kodzie tworzonym z użyciem AI także `24-kod-z-ai.md`
 
 [...]
 

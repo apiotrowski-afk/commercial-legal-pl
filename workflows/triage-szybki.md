@@ -136,6 +136,7 @@ YELLOW i RED zostawiają sprawę otwartą. Następny krok = workflow `pelna-anal
 - `workflows/audyt-ryzyk.md` — głębsza analiza ryzyk dla YELLOW
 - `references/zlote-reguly.md` — Złote Reguły jako filtr dla GREEN/YELLOW/RED
 - `references/baza-klauzul/INDEX.md` — referencja do typowych klauzul KTZR (do porównania)
+- `references/baza-klauzul/24-kod-z-ai.md` — sygnał do pogłębienia, gdy umowa dotyczy kodu tworzonego z użyciem AI
 
 ## Zastrzeżenie końcowe
 

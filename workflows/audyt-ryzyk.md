@@ -64,6 +64,7 @@ Przeczytaj umowę z uwagą na typowe obszary ryzyka. Otwórz `references/zlote-r
 - Brak klauzuli anty-copyleft (ryzyko nabycia oprogramowania z GPL/AGPL)
 - Brak gwarancji czystości IP od Zbywcy
 - Niejasny moment przejścia praw
+- Kod tworzony z użyciem AI bez testu wkładu twórczego, zasad dokumentowania i obsługi roszczeń osób trzecich → `references/baza-klauzul/24-kod-z-ai.md`
 
 **Definicje i logika:**
 - Pojęcia używane bez definicji

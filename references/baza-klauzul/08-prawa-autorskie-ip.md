@@ -21,6 +21,8 @@ Brak wskazania pól eksploatacji (przeniesienie nieskuteczne — art. 41 ust. 2 
 
 > **Zanim ocenisz pola eksploatacji** — sprawdź, czy wytwór w ogóle jest utworem: `references/baza-wiedzy/15-ochrona-utworu-test.md` (test dwustopniowy, decyzyjnik dla kodu/GUI/baz danych/wytworu AI). Rezultat nie-utwór wymaga alternatywnego tytułu (tajemnica przedsiębiorstwa, zobowiązanie umowne), nie przeniesienia praw autorskich.
 
+> **Kod tworzony z użyciem AI** — test wkładu twórczego, dokumentowanie, zapewnienie twórczego charakteru i roszczenia osób trzecich: `24-kod-z-ai.md`.
+
 ## ⭐ Dwie zasady KTZR przy przenoszeniu praw
 
 Obowiązują **zawsze**, gdy reprezentujemy stronę **nabywającą** prawa. Przy stronie zbywającej odwracamy je świadomie (zawężamy katalog, wyceniamy nowe pola odrębnie).
