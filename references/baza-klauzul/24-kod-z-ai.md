@@ -21,7 +21,7 @@ Moduł uzupełnia `08-prawa-autorskie-ip.md` (pola eksploatacji, forma przeniesi
 
 ## Test: czy wkład człowieka wystarcza do uznania rezultatu za utwór
 
-Przeprowadź przed oceną albo redakcją klauzuli IP — dla rezultatu jako całości i dla jego istotnych części. Ocena jest stopniowalna i dokonywana w konkretnym przypadku; ochrona całości nie oznacza ochrony każdego fragmentu. Nie istnieje próg procentowy ręcznej edycji przesądzający o ochronie.
+Przeprowadź przed oceną albo redakcją klauzuli IP — dla rezultatu jako całości i dla jego istotnych części. Zakres twórczego wkładu człowieka i zakres ochrony wymagają oceny konkretnego rezultatu; ochrona całości nie oznacza ochrony każdego fragmentu. Nie istnieje próg procentowy ręcznej edycji przesądzający o ochronie.
 
 ### Krok 1 — model pracy z AI (wstępne rozpoznanie)
 
@@ -88,8 +88,8 @@ Oznaczenia § A–H są robocze — przy wklejaniu do umowy zastąp je numeracj�
 
 ### § A. Narzędzia AI
 
-> 1. Wykonawca może korzystać przy wykonywaniu Umowy wyłącznie z Narzędzi AI wskazanych w Załączniku nr [_], który dla każdego narzędzia określa dostawcę, usługę i plan, dopuszczone zastosowania oraz kategorie przekazywanych informacji.
-> 2. Dodanie Narzędzia AI albo istotna zmiana warunków przetwarzania informacji przez Narzędzie AI wymaga uprzedniej akceptacji Zamawiającego w formie dokumentowej. Pozostałe zmiany Wykonawca zgłasza z wyprzedzeniem [_] dni.
+> 1. Wykonawca może korzystać przy wykonywaniu Umowy wyłącznie z Narzędzi AI wskazanych w Załączniku nr [_], który dla każdego narzędzia określa sposób wdrożenia (usługa zewnętrzna albo instalacja w infrastrukturze Strony), dostawcę, a jeżeli występują — usługę i plan, dopuszczone zastosowania oraz kategorie przekazywanych informacji.
+> 2. Dodanie Narzędzia AI albo planowana przez Wykonawcę istotna zmiana warunków przetwarzania informacji przez Narzędzie AI wymaga uprzedniej akceptacji Zamawiającego w formie dokumentowej. Pozostałe zmiany planowane przez Wykonawcę zgłasza on z wyprzedzeniem [_] dni. O zmianach wprowadzonych przez dostawcę Narzędzia AI Wykonawca zawiadamia Zamawiającego niezwłocznie, nie później niż w terminie [_] dni od uzyskania o nich informacji; jeżeli zmiana dotyczy istotnych warunków przetwarzania informacji, do czasu akceptacji Zamawiającego Wykonawca nie przekazuje temu narzędziu informacji, o których mowa w § H ust. 1.
 > 3. Aktualizacja wykazu Narzędzi AI, dopuszczonych zastosowań i kategorii informacji następuje w formie dokumentowej; do tej aktualizacji nie stosuje się wymogu surowszej formy przewidzianego dla innych zmian Umowy.
 
 **Opcjonalnie — Narzędzia AI udostępniane przez Zamawiającego** (body leasing, praca w środowisku Zamawiającego):
@@ -98,7 +98,7 @@ Oznaczenia § A–H są robocze — przy wklejaniu do umowy zastąp je numeracj�
 
 **Wariant wykonawcy ust. 2:**
 
-> Wykonawca zgłasza zmianę z wyprzedzeniem [_] dni; Zamawiający może w tym terminie zgłosić uzasadniony sprzeciw. Brak sprzeciwu w tym terminie oznacza akceptację zgłoszonej zmiany. W razie sprzeciwu Wykonawca nie wdraża zmiany do czasu uzgodnienia jej z Zamawiającym. Brak sprzeciwu nie zastępuje akceptacji wymaganej przez § H ust. 1 lit. a.
+> Wykonawca zgłasza planowaną zmianę z wyprzedzeniem [_] dni; Zamawiający może w tym terminie zgłosić uzasadniony sprzeciw. Brak sprzeciwu w tym terminie oznacza akceptację zgłoszonej zmiany. W razie sprzeciwu Wykonawca nie wdraża zmiany do czasu uzgodnienia jej z Zamawiającym. Brak sprzeciwu nie zastępuje akceptacji wymaganej przez § H ust. 1 lit. a. O zmianach wprowadzonych przez dostawcę Narzędzia AI Wykonawca zawiadamia Zamawiającego w terminie [_] dni od uzyskania o nich informacji.
 
 ⚠️ Sama lista nazw narzędzi nie wystarcza — liczy się dostawca, plan usługi i warunki przetwarzania. Nie wymagaj raportu z każdego polecenia: taki obowiązek jest nieproporcjonalny i w praktyce martwy. W body leasingu i przy pracy w środowisku Zamawiającego rozważ ust. 4; podział obowiązków dostosuj do rzeczywistej kontroli nad wyborem usługi, planem, konfiguracją i sposobem użycia. Samo udostępnienie konta nie zastępuje określenia dopuszczonych zastosowań i kategorii informacji ani spełnienia warunków z § H.
 
@@ -190,8 +190,8 @@ Zamiast § B — **Dokumentowanie zmian i użycia AI:**
 ### § H. Dane w Narzędziach AI
 
 > 1. Wykonawca nie przekazuje Narzędziom AI Informacji Poufnych ani danych osobowych przetwarzanych w związku z wykonywaniem Umowy — także przez automatyczne pobieranie kontekstu, indeksowanie repozytoriów lub telemetrię — chyba że spełnione są łącznie następujące warunki:
->    a) Zamawiający uprzednio zaakceptował daną usługę, zastosowanie i kategorie informacji w Załączniku nr [_] lub w jego aktualizacji dokonanej zgodnie z § A;
->    b) warunki usługi i jej konfiguracja zapewniają poufność, bezpieczeństwo, uzgodnioną retencję oraz niewykorzystywanie informacji do trenowania modeli;
+>    a) Zamawiający uprzednio zaakceptował dane Narzędzie AI, zastosowanie i kategorie informacji w Załączniku nr [_] lub w jego aktualizacji dokonanej zgodnie z § A;
+>    b) warunki usługi i jej konfiguracja, a przy narzędziu zainstalowanym w infrastrukturze Strony — konfiguracja, kontrola dostępu, telemetria i retencja, zapewniają poufność, bezpieczeństwo, uzgodnioną retencję oraz niewykorzystywanie informacji do trenowania ani dostrajania modeli;
 >    c) w przypadku danych osobowych spełniono wymagania RODO, w tym dotyczące dalszego powierzenia przetwarzania (art. 28 ust. 2 i 4) i przekazywania danych do państw trzecich.
 > 2. Wykonawca nie umieszcza haseł, kluczy API, tokenów ani innych danych dostępowych w materiałach udostępnianych Narzędziom AI, w szczególności w poleceniach, plikach, dziennikach zdarzeń ani automatycznie pobieranym kontekście, i stosuje zabezpieczenia ograniczające ich automatyczne przekazanie. Zakaz nie dotyczy użycia poświadczenia przez zatwierdzony mechanizm uwierzytelnienia, jeżeli nie jest ono ujawniane modelowi.
 

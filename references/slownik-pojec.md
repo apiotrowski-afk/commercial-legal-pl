@@ -69,7 +69,7 @@ Przykłady definicji z konkretnych typów umów zostają w `baza-klauzul/03-defi
 ### Siła Wyższa
 **Definicja:** zdarzenie zewnętrzne, niemożliwe do przewidzenia, którego skutkom nie można zapobiec mimo zachowania należytej staranności, takie jak wojna, klęski żywiołowe, strajki o zasięgu ogólnokrajowym, akty władzy państwowej, które uniemożliwia jednej ze Stron wykonanie jej zobowiązań.
 **Kiedy używać:** każda umowa o świadczenia ciągłe lub z odległym terminem.
-**Pułapki:** Kodeks cywilny posługuje się pojęciem siły wyższej, ale go nie definiuje — definicja umowna rozstrzyga spory o zakres. Określ też skutki: obowiązek zawiadomienia, zawieszenie terminów, prawo rozwiązania umowy, jeżeli przeszkoda trwa dłużej niż uzgodniony okres.
+**Pułapki:** Kodeks cywilny posługuje się pojęciem siły wyższej, ale go nie definiuje — definicja umowna doprecyzowuje zakres pojęcia na potrzeby umowy i ogranicza ryzyko sporów. Określ też skutki: obowiązek zawiadomienia, zawieszenie terminów, prawo rozwiązania umowy, jeżeli przeszkoda trwa dłużej niż uzgodniony okres.
 **Powiązane:** `baza-wiedzy/06-sila-wyzsza-i-podwykonawcy.md`.
 
 ### Specjalista
