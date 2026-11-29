@@ -58,7 +58,7 @@ W sporze ekspertyza techniczna pomaga ustalić proces powstania kodu; o kwalifik
 
 - **Zidentyfikowano twórczy wkład człowieka** — można zaproponować zapewnienie twórczego charakteru oznaczonych Jednostek Rezultatu (§ C–D), po ustaleniu praw do nich i zasad odpowiedzialności.
 - **Ocena niepewna** — przedstaw niepewność, zakres możliwej ochrony i wariant przejęcia tego ryzyka przez wykonawcę; sam wykaz wyłączeń nie rozstrzyga kwalifikacji.
-- **Nie zidentyfikowano wkładu** — nie przedstawiaj przeniesienia praw jako zapewniającego wyłączność. Jeżeli ochrona jest wymaganiem zamawiającego, zmień sposób wykonania lub zakres świadczenia; w pozostałych przypadkach oprzyj się na § F (elementy niechronione) i § G (roszczenia osób trzecich).
+- **Nie zidentyfikowano wkładu** — nie przedstawiaj przeniesienia praw jako zapewniającego wyłączność. Jeżeli ochrona jest wymaganiem zamawiającego, zmień sposób wykonania lub zakres świadczenia; w pozostałych przypadkach oprzyj się na § F (elementy niechronione) i § G (roszczenia osób trzecich). Po stronie wykonawcy użyj wariantu bez zapewnienia twórczego charakteru (po § D).
 
 ## ⚠️ Red flags
 
@@ -84,19 +84,23 @@ Oznaczenia § A–H są robocze — przy wklejaniu do umowy zastąp je numeracj�
 
 > Oprogramowanie i usługi wymienione w Załączniku nr [_] jako niebędące Narzędziami AI nie są Narzędziami AI na potrzeby Umowy.
 
-⚠️ Wyłączenie systemów opartych na regułach przejmuje kryterium z motywu 12 AI Act. Modele AI ogólnego przeznaczenia są wymienione osobno, bo AI Act odróżnia model od systemu — bez tego bezpośrednie wywołanie modelu mogłoby wypaść poza definicję. Domniemanie rozszerza zakres obowiązków umownych (§ A, § H); nie wiąże organów nadzoru.
+⚠️ Wyłączenie systemów opartych na regułach przejmuje kryterium z motywu 12 AI Act. Modele AI ogólnego przeznaczenia są wymienione osobno, bo AI Act odróżnia model od systemu — bez tego bezpośrednie wywołanie modelu mogłoby wypaść poza definicję. Domniemanie rozszerza zakres obowiązków umownych (§ A, § H); nie wiąże organów nadzoru. Definicja Informacji Poufnych odsyła do klauzuli poufności Umowy — jeżeli Umowa jej nie zawiera, dodaj ją (zob. `09-poufnosc.md`) albo opisz w § H chronione informacje przez ich cechy (np. informacje przekazane przez Zamawiającego lub go dotyczące, które nie są publicznie dostępne).
 
 ### § A. Narzędzia AI
 
-> 1. Wykonawca może korzystać przy wykonywaniu Umowy z Narzędzi AI wskazanych w Załączniku nr [_], który dla każdego narzędzia określa dostawcę, usługę i plan, dopuszczone zastosowania oraz kategorie przekazywanych informacji.
+> 1. Wykonawca może korzystać przy wykonywaniu Umowy wyłącznie z Narzędzi AI wskazanych w Załączniku nr [_], który dla każdego narzędzia określa dostawcę, usługę i plan, dopuszczone zastosowania oraz kategorie przekazywanych informacji.
 > 2. Dodanie Narzędzia AI albo istotna zmiana warunków przetwarzania informacji przez Narzędzie AI wymaga uprzedniej akceptacji Zamawiającego w formie dokumentowej. Pozostałe zmiany Wykonawca zgłasza z wyprzedzeniem [_] dni.
 > 3. Aktualizacja wykazu Narzędzi AI, dopuszczonych zastosowań i kategorii informacji następuje w formie dokumentowej; do tej aktualizacji nie stosuje się wymogu surowszej formy przewidzianego dla innych zmian Umowy.
+
+**Opcjonalnie — Narzędzia AI udostępniane przez Zamawiającego** (body leasing, praca w środowisku Zamawiającego):
+
+> 4. Jeżeli Narzędzie AI udostępnia Zamawiający, w szczególności w ramach własnej licencji lub środowiska, Zamawiający odpowiada w stosunkach między Stronami za wybór usługi i planu oraz za konfigurację pozostającą pod jego kontrolą, w tym za zapewnienie w tym zakresie spełnienia warunku z § H ust. 1 lit. b. Wykonawca korzysta z narzędzia zgodnie z Umową i instrukcjami Zamawiającego. Udostępnienie narzędzia stanowi akceptację w rozumieniu § H ust. 1 lit. a pod warunkiem ujęcia go w Załączniku nr [_] lub jego aktualizacji zgodnie z ust. 1–3, wyłącznie w zakresie wskazanych tam zastosowań i kategorii informacji. Postanowienie nie uchyla warunków dopuszczalności przekazywania informacji określonych w § H ani obowiązków każdej ze Stron wynikających z RODO. Wykonawca uprzedza Zamawiającego o ryzykach, które rozpoznał lub powinien był rozpoznać przy zachowaniu zawodowej staranności.
 
 **Wariant wykonawcy ust. 2:**
 
 > Wykonawca zgłasza zmianę z wyprzedzeniem [_] dni; Zamawiający może w tym terminie zgłosić uzasadniony sprzeciw. Brak sprzeciwu w tym terminie oznacza akceptację zgłoszonej zmiany. W razie sprzeciwu Wykonawca nie wdraża zmiany do czasu uzgodnienia jej z Zamawiającym. Brak sprzeciwu nie zastępuje akceptacji wymaganej przez § H ust. 1 lit. a.
 
-⚠️ Sama lista nazw narzędzi nie wystarcza — liczy się dostawca, plan usługi i warunki przetwarzania. Nie wymagaj raportu z każdego polecenia: taki obowiązek jest nieproporcjonalny i w praktyce martwy.
+⚠️ Sama lista nazw narzędzi nie wystarcza — liczy się dostawca, plan usługi i warunki przetwarzania. Nie wymagaj raportu z każdego polecenia: taki obowiązek jest nieproporcjonalny i w praktyce martwy. W body leasingu i przy pracy w środowisku Zamawiającego rozważ ust. 4; podział obowiązków dostosuj do rzeczywistej kontroli nad wyborem usługi, planem, konfiguracją i sposobem użycia. Samo udostępnienie konta nie zastępuje określenia dopuszczonych zastosowań i kategorii informacji ani spełnienia warunków z § H.
 
 ### § B. Dokumentowanie wkładu człowieka
 
@@ -125,7 +129,21 @@ Oznaczenia § A–H są robocze — przy wklejaniu do umowy zastąp je numeracj�
 > 4. Niezależnie od uprawnień z ust. 1 Wykonawca naprawi szkodę wynikającą z niezgodności z zapewnieniem. Przy ustalaniu odszkodowania uwzględnia się świadczenia otrzymane na podstawie ust. 1 i innych postanowień Umowy w zakresie, w jakim pokrywają ten sam uszczerbek.
 > 5. Łączna odpowiedzialność odszkodowawcza Wykonawcy na podstawie ust. 4 jest ograniczona do [_]. Limit ten zastępuje ogólny limit odpowiedzialności z § [_] Umowy i nie dotyczy szkody wyrządzonej umyślnie. Koszty wykonania obowiązków z ust. 1 lit. a oraz zwrot wynagrodzenia na podstawie ust. 1 lit. b nie podlegają temu limitowi ani go nie pomniejszają. Do świadczeń z § G stosuje się wyłącznie zasady ograniczenia odpowiedzialności określone w § G.
 
-⚠️ Odpowiedzialność niezależna od winy nie zwalnia zamawiającego z wykazania szkody i związku przyczynowego (art. 361, 471 KC). Szkodą mogą być np. koszty zastąpienia elementu albo wykazane utracone korzyści — nie wystarczy hipotetyczna niższa wycena spółki. Obniżenie wynagrodzenia o pełną kwotę Jednostki to świadoma decyzja ekonomiczna — rezultat może mimo braku ochrony zachować wartość użytkową. Ograniczenia odpowiedzialności za szkodę wyrządzoną umyślnie nie da się zastrzec (art. 473 § 2 KC).
+⚠️ Odpowiedzialność niezależna od winy nie zwalnia zamawiającego z wykazania szkody i związku przyczynowego (art. 361, 471 KC). Szkodą mogą być np. koszty zastąpienia elementu albo wykazane utracone korzyści — nie wystarczy hipotetyczna niższa wycena spółki. Obniżenie wynagrodzenia o pełną kwotę Jednostki to świadoma decyzja ekonomiczna — rezultat może mimo braku ochrony zachować wartość użytkową. Ograniczenia odpowiedzialności za szkodę wyrządzoną umyślnie nie da się zastrzec (art. 473 § 2 KC). Uprawnienia z § D nie wyłączają rękojmi za wady — jeżeli mają działać obok niej albo zamiast niej, zapisz to wprost, żeby uniknąć sporu o zbieg uprawnień.
+
+### Wariant wykonawcy — bez zapewnienia twórczego charakteru
+
+Zastępuje § C–D. Przy tym wariancie usuń § F ust. 4 i sprawdź, czy Specyfikacja ani ogólna klauzula IP nie ustanawiają równoległego zapewnienia.
+
+> 1. Wykonawca informuje, że przy wykonywaniu Umowy korzysta z Narzędzi AI na zasadach określonych w § A. Przeniesienie autorskich praw majątkowych następuje na zasadach określonych w Umowie i obejmuje istniejące prawa do tych elementów Rezultatu, które stanowią utwory i zgodnie z Umową są objęte przeniesieniem.
+> 2. Wykonawca nie zapewnia, że Rezultat lub jego poszczególne elementy stanowią utwór. Postanowienie to nie uchyla obowiązków ani odpowiedzialności Wykonawcy wynikających z pozostałych postanowień Umowy, w szczególności § E, § F i § G.
+
+Zamiast § B — **Dokumentowanie zmian i użycia AI:**
+
+> 1. Wykonawca prowadzi historię zmian Rezultatu w repozytorium kodu, z opisami zmian. Wraz z przekazaniem Rezultatu albo jego części do odbioru udostępnia Zamawiającemu odpowiadającą im historię zmian oraz informację o zakresie użycia Narzędzi AI przy poszczególnych częściach Rezultatu.
+> 2. Zasady dostępu, zabezpieczenia i okresy przechowywania tych materiałów określa Załącznik nr [_].
+
+⚠️ Brak zapewnienia twórczego charakteru nie uchyla obowiązku przekazania Rezultatu. § F reguluje przekazanie elementów niechronionych i zobowiązania Wykonawcy dotyczące korzystania z nich w zakresie uzgodnionym w Umowie; nie tworzy praw wyłącznych ani nie wiąże osób trzecich. § G reguluje skutki roszczeń osób trzecich zgodnie z wybranym wariantem odpowiedzialności. Jeżeli Zamawiający wymaga zapewnienia twórczego charakteru, po ocenie wkładu człowieka zaproponuj je dla oznaczonych Jednostek Rezultatu (§ C–D), z uzgodnionymi wyłączeniami i odrębnym limitem odpowiedzialności odszkodowawczej zgodnie z § D ust. 5.
 
 ### § E. Prawa do Rezultatu
 
@@ -133,13 +151,13 @@ Oznaczenia § A–H są robocze — przy wklejaniu do umowy zastąp je numeracj�
 > 2. Komponenty, do których Wykonawca udziela licencji zamiast przeniesienia praw, oraz komponenty osób trzecich wraz z ich licencjami wskazuje Załącznik nr [_].
 > 3. Wykonawca zapewni, w zakresie prawnie dopuszczalnym, że twórcy nie będą wykonywać autorskich praw osobistych w sposób utrudniający korzystanie z Rezultatu zgodnie z Umową.
 
-⚠️ Postanowienie nie zastępuje klauzuli przenoszącej prawa: pola eksploatacji (art. 41 ust. 2 PrAut) i forma pisemna pod rygorem nieważności (art. 53 PrAut) — zob. `08-prawa-autorskie-ip.md`. Prawa do programu stworzonego przez pracownika w ramach obowiązków przysługują pracodawcy (art. 74 ust. 3 PrAut), ale ta reguła nie obejmuje współpracowników B2B ani podwykonawców — tu potrzebny jest łańcuch umów.
+⚠️ Postanowienie nie zastępuje klauzuli przenoszącej prawa: pola eksploatacji (art. 41 ust. 2 PrAut) i forma pisemna pod rygorem nieważności (art. 53 PrAut) — zob. `08-prawa-autorskie-ip.md`. Autorskie prawa majątkowe do programu stworzonego przez pracownika w wyniku wykonywania obowiązków ze stosunku pracy przysługują pracodawcy, o ile umowa nie stanowi inaczej (art. 74 ust. 3 PrAut) — sprawdź zakres obowiązków i postanowienia umowne. Reguła nie obejmuje współpracowników B2B ani podwykonawców; tu potrzebny jest łańcuch umów.
 
 ### § F. Elementy niechronione
 
 > 1. Brak ochrony prawnoautorskiej elementu Rezultatu nie uchyla obowiązku przekazania go Zamawiającemu w uzgodnionych postaciach, w tym kodu źródłowego i dokumentacji.
 > 2. Wykonawca przez [_] od odbioru nie będzie wykorzystywać na rzecz osób trzecich ani udostępniać elementów niechronionych opracowanych wyłącznie dla Zamawiającego i wskazanych w Załączniku nr [_]. Zobowiązanie nie obejmuje ogólnej wiedzy i umiejętności zawodowych ani komponentów przeznaczonych do wielokrotnego wykorzystania, wskazanych w Załączniku nr [_].
-> 3. Wykonawca nie będzie dochodzić wobec Zamawiającego ani osób korzystających za jego zgodą roszczeń związanych z korzystaniem z elementów niechronionych w zakresie uzgodnionym w Umowie.
+> 3. Wykonawca nie będzie dochodzić wobec Zamawiającego ani osób korzystających za jego zgodą roszczeń związanych z korzystaniem z elementów niechronionych w zakresie uzgodnionym w Umowie. Postanowienie nie ogranicza roszczeń o zapłatę wynagrodzenia ani roszczeń wynikających z naruszenia obowiązków określonych w Umowie.
 > 4. Postanowienia ust. 1–3 nie zwalniają Wykonawcy z odpowiedzialności przewidzianej w § C i § D.
 
 ⚠️ Te zobowiązania wiążą tylko strony i nie tworzą prawa wyłącznego wobec osób trzecich. Ochrona tajemnicy przedsiębiorstwa może działać niezależnie od prawa autorskiego, jeżeli spełnione są przesłanki art. 11 ust. 2 u.z.n.k. (m.in. wartość gospodarcza i działania służące zachowaniu poufności); nie daje monopolu na rozwiązania opracowane przez innych zgodnie z prawem. Do elementu, który nie jest utworem, nie udziela się licencji prawnoautorskiej.
@@ -156,16 +174,22 @@ Oznaczenia § A–H są robocze — przy wklejaniu do umowy zastąp je numeracj�
 > 5. Ugoda finansowana przez Wykonawcę wymaga jego zgody, której nie może on bezzasadnie odmówić ani opóźniać. Jeżeli Wykonawca nie odpowie w terminie [_] dni od otrzymania projektu ugody wraz z informacjami potrzebnymi do oceny jej warunków, Zamawiający może zawrzeć ugodę na obiektywnie uzasadnionych warunkach. Każda Strona może bez zgody drugiej Strony podejmować we własnym imieniu pilne czynności niezbędne do zachowania terminów, zabezpieczenia dowodów lub zapobieżenia zwiększeniu szkody; wyjątek ten nie obejmuje zawarcia ugody, uznania roszczenia ani zrzeczenia się prawa i nie upoważnia do działania w imieniu drugiej Strony.
 > 6. Do świadczeń z niniejszego paragrafu nie stosuje się limitów kwotowych ani wyłączeń kategorii szkód przewidzianych w § [_].
 
-**Wariant wykonawcy:** zastąpić ust. 6 poniższym brzmieniem i dodać ust. 7. W wariancie podstawowym ust. 7 nie występuje.
+**Wariant wykonawcy:** zastąpić ust. 6 poniższym brzmieniem i dodać ust. 7; opcjonalnie zastąpić także ust. 1 brzmieniem opartym na zasadzie winy. W wariancie podstawowym ust. 7 nie występuje.
 
+> 1. *(opcjonalnie, zamiast ust. 1)* Wykonawca ponosi wobec Zamawiającego skutki roszczeń osób trzecich opartych na zarzucie, że Rezultat albo korzystanie z niego zgodnie z Umową narusza prawa własności intelektualnej, tajemnicę przedsiębiorstwa albo warunki licencji komponentów, chyba że naruszenie jest następstwem okoliczności, za które Wykonawca nie ponosi odpowiedzialności.
+>
 > 6. Łączna odpowiedzialność Wykonawcy z niniejszego paragrafu, wraz z kosztami obrony, nie przekracza [_]% wynagrodzenia netto określonego w Umowie [przy umowie ramowej: za Zamówienia objęte roszczeniem], nie mniej jednak niż [_] zł. Limit nie obejmuje szkody wyrządzonej umyślnie.
-> 7. Obowiązki Wykonawcy nie obejmują skutków wynikających wyłącznie z materiałów dostarczonych przez Zamawiającego, zmian dokonanych bez udziału Wykonawcy albo korzystania z Rezultatu poza zakresem Umowy, chyba że Wykonawca przy zachowaniu zawodowej staranności powinien był rozpoznać ryzyko i nie uprzedził o nim Zamawiającego.
+> 7. Obowiązki Wykonawcy wynikające z niniejszego paragrafu nie obejmują skutków wynikających wyłącznie z materiałów dostarczonych przez Zamawiającego, wyboru usługi lub planu Narzędzia AI dokonanego przez Zamawiającego albo konfiguracji tego narzędzia pozostającej pod kontrolą Zamawiającego, zmian dokonanych bez udziału Wykonawcy albo korzystania z Rezultatu poza zakresem Umowy, chyba że Wykonawca przy zachowaniu zawodowej staranności powinien był rozpoznać ryzyko i nie uprzedził o nim Zamawiającego.
 
-⚠️ Roszczenia osób trzecich wynikają zwykle nie z tego, że kod nie jest utworem, ale z naruszenia — wynik AI może odtwarzać fragmenty cudzego kodu albo kodu na licencji copyleft. Postanowienie reguluje rozliczenia między stronami; nie pozbawia osoby trzeciej roszczeń wobec zamawiającego. Punktem odniesienia jest przyrzeczenie zwolnienia z długu (art. 392 KC), ale samo ono nie reguluje finansowania obrony ani ugód — stąd ust. 2–5. Wykonawca: sprawdź, czy polisa OC obejmuje naruszenia IP i odpowiedzialność przyjętą umownie.
+**Opcjonalnie (zamawiający) — ubezpieczenie:**
+
+> [_]. Wykonawca oświadcza, że posiada ubezpieczenie odpowiedzialności cywilnej obejmujące odpowiedzialność za naruszenie praw własności intelektualnej osób trzecich, w tym odpowiedzialność przyjętą w Umowie, na sumę gwarancyjną nie niższą niż [_] zł, i zobowiązuje się utrzymywać je przez okres [_] od odbioru oraz na żądanie Zamawiającego przedstawić dokument potwierdzający.
+
+⚠️ Roszczenia osób trzecich wynikają zwykle nie z tego, że kod nie jest utworem, ale z naruszenia — wynik AI może odtwarzać fragmenty cudzego kodu albo kodu na licencji copyleft. Postanowienie reguluje rozliczenia między stronami; nie pozbawia osoby trzeciej roszczeń wobec zamawiającego. Punktem odniesienia jest przyrzeczenie zwolnienia z długu (art. 392 KC), ale samo ono nie reguluje finansowania obrony ani ugód — stąd ust. 2–5. Ochrona bez limitu jest warta tyle, ile wypłacalność wykonawcy — przy jednoosobowej działalności rozważ wymóg polisy OC (ustęp opcjonalny). Wykonawca: sprawdź, czy polisa obejmuje naruszenia IP i odpowiedzialność przyjętą umownie; „suma gwarancyjna” to termin ubezpieczeniowy, nie gwarancja wykonawcy.
 
 ### § H. Dane w Narzędziach AI
 
-> 1. Wykonawca nie przekazuje Narzędziom AI Informacji Poufnych ani danych osobowych przetwarzanych w związku z wykonywaniem Umowy — także przez automatyczne pobieranie kontekstu, indeksowanie repozytoriów lub telemetrię — chyba że:
+> 1. Wykonawca nie przekazuje Narzędziom AI Informacji Poufnych ani danych osobowych przetwarzanych w związku z wykonywaniem Umowy — także przez automatyczne pobieranie kontekstu, indeksowanie repozytoriów lub telemetrię — chyba że spełnione są łącznie następujące warunki:
 >    a) Zamawiający uprzednio zaakceptował daną usługę, zastosowanie i kategorie informacji w Załączniku nr [_] lub w jego aktualizacji dokonanej zgodnie z § A;
 >    b) warunki usługi i jej konfiguracja zapewniają poufność, bezpieczeństwo, uzgodnioną retencję oraz niewykorzystywanie informacji do trenowania modeli;
 >    c) w przypadku danych osobowych spełniono wymagania RODO, w tym dotyczące dalszego powierzenia przetwarzania (art. 28 ust. 2 i 4) i przekazywania danych do państw trzecich.
@@ -188,4 +212,4 @@ Oznaczenia § A–H są robocze — przy wklejaniu do umowy zastąp je numeracj�
 
 1. **Audyt** (`workflows/audyt-ryzyk.md`, `workflows/triage-szybki.md`): ustal rezultat, wymagany zakres ochrony, sposób użycia AI, źródła komponentów i łańcuch nabycia praw. Przeprowadź test dla istotnych Jednostek. Odrębnie oceń ryzyko braku ochrony i ryzyko naruszenia cudzych praw. Wskaż, której strony dotyczy każde ryzyko — reprezentowana strona wpływa na priorytet rekomendacji, nie na istnienie ryzyka.
 2. **Generowanie** (`workflows/generator-umow.md`): dobierz wariant do uzgodnionego podziału ryzyka. Przed przedstawieniem tekstu jako gotowego ustal Jednostki objęte zapewnieniem, wyłączenia, kwoty przypisane Jednostkom, terminy, limity, procedurę obrony, narzędzia i zasady przetwarzania danych. Jeżeli brakuje informacji, oznacz decyzję do uzgodnienia. **Nie wymyślaj list komponentów, twórców, narzędzi ani wyników kontroli.**
-3. **Kontrola spójności**: sprawdź zgodność z postanowieniami o przeniesieniu praw, licencjach, odbiorze, wadach, rozwiązaniu umowy, odpowiedzialności, poufności i danych; ujednolić definicje (zob. `references/slownik-pojec.md`). Nie przedstawiaj wyniku skanera podobieństwa ani analizy licencji jako dowodu „pełnej czystości prawnej” kodu.
+3. **Kontrola spójności**: sprawdź zgodność z postanowieniami o przeniesieniu praw, licencjach, odbiorze, wadach, rozwiązaniu umowy, odpowiedzialności, poufności i danych oraz zadbaj o jednolite definicje (zob. `references/slownik-pojec.md`). Nie przedstawiaj wyniku skanera podobieństwa ani analizy licencji jako dowodu „pełnej czystości prawnej” kodu.

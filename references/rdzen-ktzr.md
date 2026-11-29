@@ -14,6 +14,8 @@ Reguły oznaczone [P] mogą być **nadpisane przez `practice-profile.md`**.
 
 - Gdy MCP `legal-cite` aktywny: `verify_article("art. N ust. M KOD")` — **obowiązkowe**, nie opcjonalne
 - Gdy MCP niedostępny: dopisz `[NIEZWERYFIKOWANE]` przy każdym cytacie przepisu
+- Wynik z oceną „aktualność nieustalona” (nowelizacje po tekście jednolitym) → powtórz zapytanie z parametrem `na_dzien` = dzisiejsza data, żeby ustalić, czy nowelizacje dotyczą artykułu; dopiero gdy i to nie rozstrzyga, zaznacz to przy cytacie
+- Jednostki z indeksem górnym zapisuj w nawiasie kwadratowym: `art. 385[5] KC`, `art. 22[3] KP`
 - Format: `art. N [ust. M] [§ P] [lit. X] KOD` — np. `art. 28 ust. 3 RODO`, `art. 473 § 2 KC`
 - Halucynacja treści artykułu = **błąd prawny**, nie stylistyczny
 - Akty są cachowane w sesji — pierwsze pobranie jednorazowe; kolejne natychmiastowe
@@ -112,7 +114,7 @@ Cicha samokontrola przed wysłaniem: komplet obszarów pokryty · każdemu przyp
 Przy audycie i pełnej analizie, **zanim** ocenisz klauzule per kategoria, przebiegnij katalog norm bezwzględnie obowiązujących (`references/normy-bezwzglednie.md`). Klauzula obchodząca *ius cogens* (np. wyłączenie winy umyślnej — art. 473 § 2 KC, kara umowna za zobowiązanie pieniężne — art. 483 § 1 KC, przeniesienie praw osobistych — art. 16 PrAut) jest **nieważna z mocy prawa**, nie „ryzykowna" — to inny rodzaj wady, którego nie da się wynegocjować.
 
 - Trafienie w katalog → flaga 🔴 i przesunięcie werdyktu-triage do 🟥.
-- Sprawdź **trigger mikroprzedsiębiorcy** (art. 3855 KC) — jeśli aktywny, włącz skan klauzul abuzywnych jak wobec konsumenta.
+- Sprawdź **trigger mikroprzedsiębiorcy** (art. 385⁵ KC) — jeśli aktywny, włącz skan klauzul abuzywnych jak wobec konsumenta.
 - Klauzule graniczne → **test pięciopunktowy z efektem kumulatywnym** (tamże): nawet gdy każda klauzula z osobna jest dopuszczalna, ich suma może być niedopuszczalna.
 
 ## R11 · Walidacja cytatu z dokumentu

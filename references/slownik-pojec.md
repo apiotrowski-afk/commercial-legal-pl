@@ -1,6 +1,6 @@
 # Słownik pojęć umownych
 
-Wspólna baza definicji dla generatora umów, audytu i kontroli spójności. Hasła są ułożone alfabetycznie; każde ma definicję wzorcową, warianty, zakres użycia, pułapki i powiązania. Słownik rośnie razem z modułami bazy klauzul — każdy nowy moduł dopisuje swoje hasła.
+Wspólna baza definicji dla generatora umów, audytu i kontroli spójności. Hasła są ułożone alfabetycznie; każde zawiera definicję wzorcową, zakres użycia, pułapki i powiązania; wybrane hasła zawierają także warianty. Słownik rośnie razem z modułami bazy klauzul — każdy nowy moduł dopisuje swoje hasła.
 
 Przykłady definicji z konkretnych typów umów zostają w `baza-klauzul/03-definicje.md`; tu jest wersja do ponownego użycia.
 
@@ -8,8 +8,8 @@ Przykłady definicji z konkretnych typów umów zostają w `baza-klauzul/03-defi
 
 1. **Generator** (`workflows/generator-umow.md`) bierze definicje ze słownika, a nie tworzy własnych. Jeżeli hasła brakuje — powiedz to i zaproponuj brzmienie do akceptacji użytkownika.
 2. **Jedno pojęcie, jedno znaczenie.** Pojęcie pisane wielką literą ma definicję i jest używane w tym samym znaczeniu w całej umowie i jej załącznikach. Sprawdza to `workflows/weryfikacja-spojnosci-odeslan.md`.
-3. **Audyt:** definicja w umowie sprzeczna ze słownikiem albo z definicją ustawową, do której umowa odsyła, to ustalenie do raportu — z cytatem obu brzmień.
-4. **„W szczególności” i „w tym”** oznaczają wyliczenie przykładowe. Jeżeli katalog ma być zamknięty (np. pola eksploatacji — art. 41 ust. 2 PrAut), nie używaj tych zwrotów.
+3. **Audyt:** różnicę względem słownika oceń w kontekście umowy i raportuj ją, jeżeli powoduje niejasność, niespójność lub istotne ryzyko. Odrębnie sprawdź zgodność z definicją ustawową, do której umowa odsyła — z cytatem obu brzmień.
+4. **„W szczególności” i „w tym”** oznaczają wyliczenie przykładowe. Pola eksploatacji wymień wyraźnie (art. 41 ust. 2 PrAut); tych zwrotów możesz używać do podania przykładów w obrębie oznaczonego pola, ale nie zastępują one wskazania dodatkowych pól.
 5. **Odesłanie do ustawy** podawaj z nazwą aktu i jednostką redakcyjną; brzmienie przepisu sprawdź w `legal-cite` przed użyciem (reguła R1 w `rdzen-ktzr.md`).
 
 ## Hasła
@@ -46,6 +46,20 @@ Przykłady definicji z konkretnych typów umów zostają w `baza-klauzul/03-defi
 **Pułapki:** sama definicja z AI Act nie obejmuje wprost modelu wywoływanego bezpośrednio (AI Act odróżnia model od systemu). Domniemanie działa na potrzeby umowy — nie zmienia kwalifikacji regulacyjnej.
 **Powiązane:** `baza-klauzul/24-kod-z-ai.md` § A, § H; `baza-klauzul/21-polityka-ai.md`.
 
+### Odbiór
+**Definicja:** przyjęcie przez Zamawiającego Rezultatu albo jego części na zasadach określonych w Umowie, potwierdzone w Protokole Odbioru albo następujące wskutek upływu terminu, jeżeli Umowa wyraźnie przewiduje taki skutek.
+**Warianty:** zamawiający — Odbiór wymaga zgodności ze Specyfikacją, a Wady Kosmetyczne go nie wstrzymują (wymaga zdefiniowania kategorii wad, zob. Wada); wykonawca — „Brak zgłoszenia niezgodności uprawniających zgodnie z Umową do odmowy Odbioru w terminie [_] Dni Roboczych od udostępnienia Rezultatu albo jego części objętej odbiorem, wraz z materiałami niezbędnymi do przeprowadzenia testów odbiorczych, oznacza Odbiór. Odbiór w tym trybie nie wyłącza roszczeń dotyczących wad, których nie można było wykryć podczas prawidłowo przeprowadzonych testów odbiorczych.”
+**Kiedy używać:** gdy Umowa przewiduje weryfikację i przyjęcie wyników prac (umowy o dzieło, wdrożeniowe, o wytworzenie oprogramowania).
+**Pułapki:** utożsamienie Odbioru wyłącznie z podpisaniem protokołu, bez określenia przesłanek odbioru i odmowy, rodzi spór o obowiązek podpisania i skutki jego braku. Przy odbiorach częściowych i końcowym wskaż, z którym zdarzeniem związane są płatności i przejście praw.
+**Powiązane:** Protokół Odbioru, Specyfikacja, Rezultat, Jednostka Rezultatu, Wada; `baza-klauzul/07-terminy-kamienie-milowe.md`.
+
+### Protokół Odbioru
+**Definicja:** dokument utrwalający wynik procedury odbioru, w szczególności dokonanie Odbioru albo odmowę Odbioru, wraz ze wskazaniem stwierdzonych niezgodności ze Specyfikacją i ich kategorii określonych w Umowie.
+**Warianty:** wykonawca — ten sam co przy haśle Odbiór: „Brak zgłoszenia niezgodności uprawniających zgodnie z Umową do odmowy Odbioru w terminie [_] Dni Roboczych od udostępnienia Rezultatu albo jego części objętej odbiorem, wraz z materiałami niezbędnymi do przeprowadzenia testów odbiorczych, oznacza Odbiór. Odbiór w tym trybie nie wyłącza roszczeń dotyczących wad, których nie można było wykryć podczas prawidłowo przeprowadzonych testów odbiorczych.”
+**Kiedy używać:** gdy wynik procedury odbioru ma być dokumentowany.
+**Pułapki:** odmowa Odbioru bez wskazania niezgodności blokuje wykonawcę — wymagaj ich wskazania i kategorii. Ustal formę protokołu; e-mail może spełniać formę dokumentową, nie zastępuje jednak formy wymaganej dla zawartych w nim odrębnych czynności, np. przeniesienia autorskich praw majątkowych.
+**Powiązane:** Odbiór, Specyfikacja, Dzień Roboczy.
+
 ### Rezultat
 **Definicja:** wszelkie wyniki prac Wykonawcy wytworzone na podstawie Umowy, w szczególności kod źródłowy i wynikowy, dokumentacja, testy i konfiguracja, w każdej wersji przekazanej Zamawiającemu.
 **Kiedy używać:** umowy o wytworzenie oprogramowania lub innych rezultatów pracy twórczej.
@@ -53,9 +67,9 @@ Przykłady definicji z konkretnych typów umów zostają w `baza-klauzul/03-defi
 **Powiązane:** Utwór, Jednostka Rezultatu; `baza-klauzul/08-prawa-autorskie-ip.md`, `baza-klauzul/24-kod-z-ai.md`.
 
 ### Siła Wyższa
-**Definicja:** zdarzenie zewnętrzne, niemożliwe do przewidzenia i niemożliwe do zapobiegnięcia, takie jak wojna, klęski żywiołowe, strajki o zasięgu ogólnokrajowym, akty władzy państwowej, które uniemożliwia jednej ze Stron wykonanie jej zobowiązań.
+**Definicja:** zdarzenie zewnętrzne, niemożliwe do przewidzenia, którego skutkom nie można zapobiec mimo zachowania należytej staranności, takie jak wojna, klęski żywiołowe, strajki o zasięgu ogólnokrajowym, akty władzy państwowej, które uniemożliwia jednej ze Stron wykonanie jej zobowiązań.
 **Kiedy używać:** każda umowa o świadczenia ciągłe lub z odległym terminem.
-**Pułapki:** Kodeks cywilny posługuje się pojęciem siły wyższej, ale go nie definiuje — definicja umowna rozstrzyga spory o zakres. Określ też skutki: obowiązek zawiadomienia, zawieszenie terminów, prawo rozwiązania po przedłużeniu.
+**Pułapki:** Kodeks cywilny posługuje się pojęciem siły wyższej, ale go nie definiuje — definicja umowna rozstrzyga spory o zakres. Określ też skutki: obowiązek zawiadomienia, zawieszenie terminów, prawo rozwiązania umowy, jeżeli przeszkoda trwa dłużej niż uzgodniony okres.
 **Powiązane:** `baza-wiedzy/06-sila-wyzsza-i-podwykonawcy.md`.
 
 ### Specjalista
@@ -64,6 +78,20 @@ Przykłady definicji z konkretnych typów umów zostają w `baza-klauzul/03-defi
 **Pułapki:** deklaracja, że Specjalista „nie jest pracownikiem”, nie przesądza o braku stosunku pracy — rozstrzygają faktyczne warunki wykonywania pracy (art. 22 § 1 i 1¹ KP).
 **Powiązane:** `baza-klauzul/04-przedmiot-umowy.md`, `baza-klauzul/13-non-solicitation.md`.
 
+### Specyfikacja
+**Definicja:** dokument stanowiący Załącznik nr [_] do Umowy, określający wymagania funkcjonalne, techniczne i jakościowe Rezultatu [oraz harmonogram prac].
+**Warianty:** brak odrębnego wariantu stron; zakres dostosuj do przedmiotu Umowy.
+**Kiedy używać:** gdy wymagania służą ustaleniu zakresu świadczenia i kryteriów odbioru.
+**Pułapki:** przywołanie Specyfikacji bez jej załączenia lub jednoznacznego oznaczenia uzgodnionej wersji utrudnia ustalenie zakresu świadczenia i kryteriów odbioru, a gdy nie wynikają one również z innych postanowień — może uniemożliwić dostateczne oznaczenie przedmiotu zobowiązania. Ustal procedurę zmian (wniosek, wycena, akceptacja) i hierarchię dokumentów przy sprzeczności z Umową.
+**Powiązane:** Rezultat, System, Odbiór; `baza-klauzul/04-przedmiot-umowy.md`.
+
+### System
+**Definicja:** oprogramowanie [krótki opis przeznaczenia], wykonane [i wdrożone] przez Wykonawcę na podstawie Umowy zgodnie ze Specyfikacją, wraz z dokumentacją.
+**Warianty:** brak odrębnego wariantu stron; zakres dostosuj do przedmiotu Umowy.
+**Kiedy używać:** gdy potrzebna jest nazwa konkretnego oprogramowania objętego pracami.
+**Pułapki:** nie mieszaj nazw (System, Oprogramowanie, Aplikacja) dla tego samego przedmiotu. Ustal, czy System wraz z dokumentacją wyczerpuje zakres Rezultatu, czy stanowi tylko jego część. Rozróżnij elementy wytworzone w ramach Umowy, komponenty istniejące wcześniej oraz komponenty osób trzecich i określ właściwe dla nich zasady przeniesienia praw lub licencjonowania (`baza-klauzul/24-kod-z-ai.md` § E).
+**Powiązane:** Rezultat, Specyfikacja; `baza-klauzul/08-prawa-autorskie-ip.md`.
+
 ### Utwór
 **Definicja:** każdy rezultat pracy Wykonawcy stanowiący utwór w rozumieniu ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych, w tym kod źródłowy, dokumentacja techniczna, oprogramowanie, projekty graficzne.
 **Kiedy używać:** umowy z przeniesieniem praw autorskich lub licencją.
@@ -71,7 +99,7 @@ Przykłady definicji z konkretnych typów umów zostają w `baza-klauzul/03-defi
 **Powiązane:** Rezultat; `baza-klauzul/08-prawa-autorskie-ip.md`, `baza-wiedzy/15-ochrona-utworu-test.md`.
 
 ### Wada
-**Definicja:** niezgodność działania Oprogramowania ze Specyfikacją, przy czym Strony wyróżniają: Wadę Krytyczną (uniemożliwia korzystanie), Wadę Istotną (ogranicza funkcjonalność), Wadę Kosmetyczną (nie wpływa na działanie).
+**Definicja:** niezgodność Oprogramowania ze Specyfikacją, dotycząca jego działania lub wyglądu, przy czym Strony wyróżniają: Wadę Krytyczną (uniemożliwia korzystanie), Wadę Istotną (ogranicza funkcjonalność), Wadę Kosmetyczną (nie wpływa na działanie).
 **Kiedy używać:** umowy wdrożeniowe, utrzymaniowe, SaaS z SLA.
-**Pułapki:** definicja odsyła do Specyfikacji — bez niej kategorie wad są nieostre. Powiąż kategorie z czasem reakcji i naprawy.
+**Pułapki:** definicja odsyła do Specyfikacji — bez niej kategorie wad są nieostre. Powiąż kategorie z czasem reakcji i naprawy. To klasyfikacja wad technicznych; wady prawne, kwestie bezpieczeństwa i dokumentacji wymagają odrębnego uregulowania, jeżeli nie mieszczą się w tej definicji.
 **Powiązane:** `baza-klauzul/07-terminy-kamienie-milowe.md`.
