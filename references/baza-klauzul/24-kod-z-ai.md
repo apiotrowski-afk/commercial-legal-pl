@@ -178,7 +178,7 @@ Zamiast § B — **Dokumentowanie zmian i użycia AI:**
 
 > 1. *(opcjonalnie, zamiast ust. 1)* Wykonawca ponosi wobec Zamawiającego skutki roszczeń osób trzecich opartych na zarzucie, że Rezultat albo korzystanie z niego zgodnie z Umową narusza prawa własności intelektualnej, tajemnicę przedsiębiorstwa albo warunki licencji komponentów, chyba że naruszenie jest następstwem okoliczności, za które Wykonawca nie ponosi odpowiedzialności.
 >
-> 6. Łączna odpowiedzialność Wykonawcy z niniejszego paragrafu, wraz z kosztami obrony, nie przekracza [_]% wynagrodzenia netto określonego w Umowie [przy umowie ramowej: za Zamówienia objęte roszczeniem], nie mniej jednak niż [_] zł. Limit nie obejmuje szkody wyrządzonej umyślnie.
+> 6. Łączna odpowiedzialność Wykonawcy z niniejszego paragrafu, wraz z kosztami obrony, nie przekracza [_]% wynagrodzenia netto określonego w Umowie [przy umowie ramowej: za Zamówienia objęte roszczeniem], nie mniej jednak niż [_] zł. Limit nie obejmuje szkody wyrządzonej umyślnie. Limit ten zastępuje ogólny limit odpowiedzialności z § [_] Umowy. Do świadczeń z niniejszego paragrafu nie stosuje się wyłączeń kategorii szkód przewidzianych w § [_].
 > 7. Obowiązki Wykonawcy wynikające z niniejszego paragrafu nie obejmują skutków wynikających wyłącznie z materiałów dostarczonych przez Zamawiającego, wyboru usługi lub planu Narzędzia AI dokonanego przez Zamawiającego albo konfiguracji tego narzędzia pozostającej pod kontrolą Zamawiającego, zmian dokonanych bez udziału Wykonawcy albo korzystania z Rezultatu poza zakresem Umowy, chyba że Wykonawca przy zachowaniu zawodowej staranności powinien był rozpoznać ryzyko i nie uprzedził o nim Zamawiającego.
 
 **Opcjonalnie (zamawiający) — ubezpieczenie:**

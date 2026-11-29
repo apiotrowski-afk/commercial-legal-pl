@@ -99,7 +99,7 @@ Przykłady definicji z konkretnych typów umów zostają w `baza-klauzul/03-defi
 **Powiązane:** Rezultat; `baza-klauzul/08-prawa-autorskie-ip.md`, `baza-wiedzy/15-ochrona-utworu-test.md`.
 
 ### Wada
-**Definicja:** niezgodność Oprogramowania ze Specyfikacją, dotycząca jego działania lub wyglądu, przy czym Strony wyróżniają: Wadę Krytyczną (uniemożliwia korzystanie), Wadę Istotną (ogranicza funkcjonalność), Wadę Kosmetyczną (nie wpływa na działanie).
+**Definicja:** niezgodność Systemu ze Specyfikacją, dotycząca jego działania lub wyglądu, przy czym Strony wyróżniają: Wadę Krytyczną (uniemożliwia korzystanie), Wadę Istotną (ogranicza funkcjonalność), Wadę Kosmetyczną (nie wpływa na działanie).
 **Kiedy używać:** umowy wdrożeniowe, utrzymaniowe, SaaS z SLA.
 **Pułapki:** definicja odsyła do Specyfikacji — bez niej kategorie wad są nieostre. Powiąż kategorie z czasem reakcji i naprawy. To klasyfikacja wad technicznych; wady prawne, kwestie bezpieczeństwa i dokumentacji wymagają odrębnego uregulowania, jeżeli nie mieszczą się w tej definicji.
 **Powiązane:** `baza-klauzul/07-terminy-kamienie-milowe.md`.

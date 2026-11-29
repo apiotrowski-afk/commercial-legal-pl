@@ -106,7 +106,7 @@ Detailed installation instructions in the [Polish README](./README.md).
 
 New modules are published as they become ready; the (non-binding) goal is roughly one a week. Next in line (order may change):
 
-- IP in apps built with AI: warranties on transfer of rights, licensing models, trade secrets
+- IP in apps built with AI, next part: licensing models and trade secrets (the creative-contribution test, assurances and third-party claims are already in module 24)
 - consistency across a client's document set: whether the privacy policy, DPA, AI register and contracts contradict each other
 - edits as tracked changes in a Word file
 - circumvention test — an extension of the current counterparty review: a counterparty who has already signed and looks for a loophole in performance, plus an attack on terms applied to many customers

@@ -213,7 +213,7 @@ Skill nie powstał z niczego — korzystamy z:
 
 Kolejne moduły publikujemy w miarę gotowości; celem (niewiążącym) jest mniej więcej jeden tygodniowo. Najbliższe w kolejce (kolejność może się zmienić):
 
-- prawa do kodu w aplikacjach budowanych z AI: gwarancje przy przeniesieniu praw, modele licencjonowania, tajemnica przedsiębiorstwa
+- prawa do kodu w aplikacjach budowanych z AI, dalsza część: modele licencjonowania i tajemnica przedsiębiorstwa (test wkładu twórczego, zapewnienia i roszczenia osób trzecich są już w module 24)
 - spójność pakietu dokumentów: czy polityka prywatności, umowa powierzenia, rejestr systemów AI i umowy klienta sobie nie przeczą
 - poprawki jako śledzone zmiany w pliku Word
 - test obejścia — rozszerzenie obecnej oceny oczami drugiej strony: kontrahent, który już podpisał umowę i szuka luki przy jej wykonaniu, oraz atak na regulamin stosowany wobec wielu klientów

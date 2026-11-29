@@ -1,7 +1,7 @@
 ---
 type: Index
 title: Baza klauzul KTZR
-description: Katalog 23 kategorii klauzul z umów kancelarii KTZR — IT, NDA, body-leasing, SaaS, ugody, polityka AI, monitoring pracowników, umowa ramowa.
+description: Katalog 24 kategorii klauzul z umów kancelarii KTZR — IT, NDA, body-leasing, SaaS, ugody, polityka AI, monitoring pracowników, umowa ramowa.
 tags: [baza-klauzul, KTZR, IT, NDA, body-leasing, SaaS, ugody, AI Act, polityka AI, monitoring, umowa ramowa]
 timestamp: 2026-09-20
 ---
