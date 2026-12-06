@@ -52,7 +52,7 @@ Wszystkie pliki bazy wiedzy to **wiedza doktrynalna**, nie tekst do kopiowania d
 |---|---|---|
 | `08-rodo-powierzenie-konstrukcja.md` | Kwalifikacja administrator/procesor/współadministrator, art. 28 ust. 3 RODO, subprocesorzy, zwrot/usunięcie danych | "Powierzenie przetwarzania", "DPA", "procesor", "administrator", "subprocesor". Generowanie umowy powierzenia |
 | `09-rodo-bezpieczenstwo-i-naruszenia.md` | Środki techniczne i organizacyjne (art. 32 RODO), incydenty bezpieczeństwa (art. 33-34 RODO) | "Środki TOMs", "ISO 27001", "SOC 2", "data breach", "incydent", "72 godziny" |
-| `10-rodo-audyt-i-odpowiedzialnosc-administracyjna.md` | Prawo audytu (art. 28 ust. 3 lit. h), kary administracyjne (art. 82-83 RODO), regres A → P | "Prawo audytu", "kontrola procesora", "kary RODO", "regres", "PUODO" |
+| `10-rodo-audyt-i-odpowiedzialnosc-administracyjna.md` | Prawo audytu (art. 28 ust. 3 lit. h), odpowiedzialność odszkodowawcza (art. 82 RODO), administracyjne kary pieniężne (art. 83 RODO), regres A → P | "Prawo audytu", "kontrola procesora", "kary RODO", "regres", "PUODO" |
 | `16-podstawy-przetwarzania.md` | Podstawy z art. 6/7/9 RODO — test trójstopniowy uzasadnionego interesu (lit. f), zgoda w stosunku pracy (art. 22¹ᵃ/ᵇ k.p.), dane szczególne (art. 9), niejednolita zmiana podstawy | Ustalenie podstawy przetwarzania dla procesu w umowie. "Uzasadniony interes", "zgoda pracownika", "monitoring", "marketing", "dane wrażliwe/szczególne", "art. 6/9" |
 
 **Siatka operacyjna DPA:** do przeglądu/konstrukcji umowy powierzenia — `references/checklist-dpa-art28.md` (18-punktowy audyt art. 28 z flagami i remediacją; uzupełnia `08` o „co sprawdzić punkt po punkcie").
