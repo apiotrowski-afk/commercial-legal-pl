@@ -44,7 +44,7 @@ Zbiór klauzul z umów kancelarii KTZR.pl, uporządkowany po kategoriach. Otwier
 | 21 | `21-polityka-ai.md` | Polityka korzystania ze sztucznej inteligencji (wzór KTZR) | Firma wdraża AI i potrzebuje polityki dla deployera — art. 4 AI Act (kompetencje), art. 5 (zakazy), art. 50 (oznaczanie). Obejmuje Rejestr narzędzi, Dane chronione, RODO, incydenty. |
 | 22 | `22-monitoring-pracownikow.md` | Monitoring pracowników — rozmowy, AI, regulamin pracy | Nagrywanie i analiza AI rozmów pracowników: art. 22³ § 4 k.p., zakaz rozpoznawania emocji (art. 5 AI Act), zakaz wyłącznej podstawy decyzji, zał. III pkt 4 lit. b, retencja, informacja 2 tygodnie przed |
 | 23 | `23-umowa-ramowa-zlecenia.md` | Umowa ramowa zlecenia — model propozycja–przyjęcie | Współpraca bez gwarancji zleceń i dostępności: konstrukcja anty-przekwalifikowaniowa (art. 22 § 1 k.p.), zastępstwo, ewidencja ≠ lista obecności, brak automatycznego przeniesienia praw, status studenta |
-| 24 | `24-kod-z-ai.md` | Kod tworzony z użyciem AI — wkład twórczy, prawa, roszczenia osób trzecich, dane | Umowy o wytworzenie oprogramowania z AI (vibecoding): test wkładu twórczego, Narzędzia AI (definicja umowna oparta na pojęciach AI Act), dokumentowanie wkładu, zapewnienie twórczego charakteru, elementy niechronione, roszczenia osób trzecich, dane w narzędziach AI |
+| 24 | `24-kod-z-ai.md` | Kod tworzony z użyciem AI — wkład twórczy, prawa, roszczenia osób trzecich, dane | Umowy o wytworzenie oprogramowania z użyciem AI, w tym w modelu określanym jako vibecoding: test wkładu twórczego, Narzędzia AI (definicja umowna oparta na pojęciach AI Act), dokumentowanie wkładu, zapewnienie twórczego charakteru, elementy niechronione, roszczenia osób trzecich, dane w narzędziach AI |
 
 ## Zasady wyboru klauzul
 

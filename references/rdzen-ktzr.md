@@ -20,6 +20,7 @@ Reguły oznaczone [P] mogą być **nadpisane przez `practice-profile.md`**.
 - Halucynacja treści artykułu = **błąd prawny**, nie stylistyczny
 - Akty są cachowane w sesji — pierwsze pobranie jednorazowe; kolejne natychmiastowe
 - **Orzeczenia sądowe:** sygnatur wyroków (np. `II CSK 123/24`) **nie podawaj z pamięci** — halucynacja sygnatury jest tak samo niebezpieczna jak halucynacja treści przepisu. Jeśli nie masz pewności — opisz tezę bez sygnatury lub oznacz `[SYGNATURA NIEZWERYFIKOWANA]`.
+- **Pełny tekst przed powołaniem:** zanim powołasz się na orzeczenie, interpretację, stanowisko organu albo artykuł (w umowie, opinii, piśmie lub analizie), przeczytaj cały tekst: orzeczenie wraz z uzasadnieniem, artykuł w całości. Teza ze streszczenia, z bazy wiedzy albo z cudzego omówienia służy tylko do odszukania źródła. Sprawdź, czy orzeczenie rzeczywiście zawiera tę tezę i czy jego stan faktyczny przystaje do sprawy. Jeżeli pełny tekst jest niedostępny, nie powołuj się na źródło albo oznacz je `[ZNANE ZE STRESZCZENIA]`.
 
 ## R2 · Bramka przed finalnym dokumentem
 
@@ -144,7 +145,7 @@ Pokaż działanie, nie tylko wynik. Liczby brak w umowie → `[BRAK DANYCH]`, ni
 
 | Symbol | Reguła | Kiedy |
 |--------|--------|-------|
-| R1 | Cytowanie → verify_article() lub [NIEZWERYFIKOWANE] | każdy cytat przepisu |
+| R1 | Cytowanie → verify_article() lub [NIEZWERYFIKOWANE]; orzeczenia i artykuły → pełny tekst przed powołaniem | każdy cytat przepisu, orzeczenia, artykułu |
 | R2 | Bramka → 3 pytania przed finalnym docs | przed każdym finalnym outputem |
 | R3 | PRAWNIK / LAIK → odpowiedni tryb outputu | na wejściu, z kontekstu |
 | R4 | practice-profile.md → nadpisuje progi i format | starcie sesji [P] |

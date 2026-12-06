@@ -8,9 +8,10 @@ Przykłady definicji z konkretnych typów umów zostają w `baza-klauzul/03-defi
 
 1. **Generator** (`workflows/generator-umow.md`) bierze definicje ze słownika, a nie tworzy własnych. Jeżeli hasła brakuje — powiedz to i zaproponuj brzmienie do akceptacji użytkownika.
 2. **Jedno pojęcie, jedno znaczenie.** Pojęcie pisane wielką literą ma definicję i jest używane w tym samym znaczeniu w całej umowie i jej załącznikach. Sprawdza to `workflows/weryfikacja-spojnosci-odeslan.md`.
-3. **Audyt:** różnicę względem słownika oceń w kontekście umowy i raportuj ją, jeżeli powoduje niejasność, niespójność lub istotne ryzyko. Odrębnie sprawdź zgodność z definicją ustawową, do której umowa odsyła — z cytatem obu brzmień.
-4. **„W szczególności” i „w tym”** oznaczają wyliczenie przykładowe. Pola eksploatacji wymień wyraźnie (art. 41 ust. 2 PrAut); tych zwrotów możesz używać do podania przykładów w obrębie oznaczonego pola, ale nie zastępują one wskazania dodatkowych pól.
-5. **Odesłanie do ustawy** podawaj z nazwą aktu i jednostką redakcyjną; brzmienie przepisu sprawdź w `legal-cite` przed użyciem (reguła R1 w `rdzen-ktzr.md`).
+3. **Audyt definicji umownych.** Definicja w umowie może brzmieć inaczej niż w słowniku; sama różnica brzmienia nie jest uchybieniem. Przy pojęciu, które ma hasło w słowniku, sprawdź, czy definicja nie zawiera błędów opisanych w punkcie „Pułapki”. Uwagę zgłoś, gdy definicja jest niejasna, sprzeczna z innymi postanowieniami umowy albo stwarza istotne ryzyko dla reprezentowanej strony. W uwadze przytocz definicję z umowy i wskaż hasło słownika. Brak hasła w słowniku nie jest powodem do zgłoszenia uwagi.
+4. **Audyt definicji odsyłających do ustawy** („w rozumieniu art. …”). Sprawdź, czy umowa zawęża lub rozszerza pojęcie ustawowe albo dodaje do niego warunki. Przytocz brzmienie z umowy i brzmienie przepisu sprawdzone w `legal-cite` (R1). Każdą rozbieżność zgłoś i wskaż jej skutek: sprzeczność wewnątrz definicji, spór o to, które brzmienie rozstrzyga, albo ryzyko dla reprezentowanej strony.
+5. **„W szczególności” i „w tym”** oznaczają wyliczenie przykładowe. Pola eksploatacji wymień wyraźnie (art. 41 ust. 2 PrAut); tych zwrotów możesz używać do podania przykładów w obrębie oznaczonego pola, ale nie zastępują one wskazania dodatkowych pól.
+6. **Odesłanie do ustawy** podawaj z nazwą aktu i jednostką redakcyjną; brzmienie przepisu sprawdź w `legal-cite` przed użyciem (reguła R1 w `rdzen-ktzr.md`).
 
 ## Hasła
 
