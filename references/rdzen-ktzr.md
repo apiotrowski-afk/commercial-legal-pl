@@ -145,7 +145,7 @@ Pokaż działanie, nie tylko wynik. Liczby brak w umowie → `[BRAK DANYCH]`, ni
 
 | Symbol | Reguła | Kiedy |
 |--------|--------|-------|
-| R1 | Cytowanie → verify_article() lub [NIEZWERYFIKOWANE]; orzeczenia i artykuły → pełny tekst przed powołaniem | każdy cytat przepisu, orzeczenia, artykułu |
+| R1 | Przepisy → verify_article() lub [NIEZWERYFIKOWANE]; orzeczenia, interpretacje, stanowiska organów i artykuły → pełny tekst albo oznaczenie zgodnie z R1 | przy cytowaniu przepisu i każdym powołaniu się na wskazane źródła |
 | R2 | Bramka → 3 pytania przed finalnym docs | przed każdym finalnym outputem |
 | R3 | PRAWNIK / LAIK → odpowiedni tryb outputu | na wejściu, z kontekstu |
 | R4 | practice-profile.md → nadpisuje progi i format | starcie sesji [P] |
