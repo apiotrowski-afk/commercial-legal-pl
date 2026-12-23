@@ -93,7 +93,7 @@ Instalacja i szczegóły: **[github.com/apiotrowski-afk/legal-cite-pl](https://g
 
 **Pozostałe z ekosystemu** (otwarte narzędzia LegalTech PL):
 - **[krs-verify](https://github.com/apiotrowski-afk/krs-verify)** — weryfikacja danych podmiotów wpisanych do KRS. Przed finalnym dokumentem skill przewiduje sprawdzenie danych stron (`verify_entity()` albo ręcznie); dla stron spoza KRS, np. przedsiębiorców z CEIDG, potrzebne jest inne źródło.
-- **[anon-legal-pl](https://github.com/apiotrowski-afk/anon-legal-pl)** — lokalna anonimizacja akt prawnych (PESEL/NIP, sygnatury) na bazie Presidio.
+- **[anon-legal-pl](https://github.com/apiotrowski-afk/anon-legal-pl)** — lokalna pseudonimizacja akt spraw (PESEL/NIP, sygnatury) na bazie Presidio.
 - **[kancelaria-dms](https://github.com/apiotrowski-afk/kancelaria-dms)** — DMS/CRM dla kancelarii (Google Workspace).
 - **[okf-legal](https://github.com/apiotrowski-afk/okf-legal)** — profil prawniczy nad Open Knowledge Format (Google): jednostka pod-dokumentowa „racja kierunkowa", relacje typowane z kierunkiem, reguły anty-halucynacyjne. Struktura klauzul tego skilla (frontmatter, `risk_level`, `mandatory_for`) jest jednym z dwóch niezależnych systemów, z których profil został zdestylowany.
 

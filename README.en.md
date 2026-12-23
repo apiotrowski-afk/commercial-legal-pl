@@ -76,7 +76,7 @@ The skill ships with **10 operational workflows** in `workflows/`: quick triage 
 - **[legal-cite-pl](https://github.com/apiotrowski-afk/legal-cite-pl)** — an MCP server that fetches the text of a cited Polish/EU provision from official sources (Sejm ELI / EUR-Lex) and reports amendments after the date of the consolidated text. It does not guarantee that the wording is the one applicable to a given matter — the version and date must be checked. With it connected, the skill's instructions require checking cited provisions against the source rather than relying on the model's memory.
 - **[okf-legal](https://github.com/apiotrowski-afk/okf-legal)** — a legal-domain profile over Google's Open Knowledge Format: a sub-document unit ("directed reason"), typed relations carrying direction, and rules for how models should use the source material. This skill's clause structure (frontmatter, `risk_level`, `mandatory_for`) is one of the two independent systems the profile was distilled from.
 - **[krs-verify](https://github.com/apiotrowski-afk/krs-verify)** — verification of entities registered in the Polish National Court Register (KRS). Before a final document the skill provides for checking party details (`verify_entity()` or manually); parties outside KRS, e.g. sole traders in CEIDG, need another source.
-- **[anon-legal-pl](https://github.com/apiotrowski-afk/anon-legal-pl)** — local anonymization of legal files (PESEL/NIP, case numbers) on Presidio.
+- **[anon-legal-pl](https://github.com/apiotrowski-afk/anon-legal-pl)** — local pseudonymization of case files (PESEL/NIP, case numbers) on Presidio.
 - **[kancelaria-dms](https://github.com/apiotrowski-afk/kancelaria-dms)** — a DMS/CRM for a law firm (Google Workspace).
 
 ## How to use this
