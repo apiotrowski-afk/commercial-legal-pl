@@ -45,6 +45,13 @@ Od 1 stycznia 2021 r. ochrona przed niedozwolonymi postanowieniami umownymi obej
 
 **Kiedy podnieść:** gdy jedną ze stron B2B jest przedsiębiorca-osoba fizyczna, a przedmiot umowy leży poza jej zwykłą specjalizacją (np. software house sprzedający usługę IT jednoosobowej kancelarii — dla kancelarii to nie jest umowa „zawodowa"). Wtedy przeskanuj umowę także pod kątem klauzul abuzywnych, tak jak wobec konsumenta.
 
+**Oświadczenie o charakterze umowy (art. 385⁵ § 1¹ KC, w `verify_article()`: `art. 385[5] KC`).** Jeżeli z treści umowy nie wynika, czy ma ona dla osoby fizycznej charakter zawodowy, osoba ta może najpóźniej w chwili zawarcia umowy oświadczyć, że umowa ma dla niej taki charakter albo że go nie ma. Druga strona nie może uzależnić zawarcia umowy od złożenia tego oświadczenia. Przepis obowiązuje od 27 listopada 2025 r. Do umów zawartych wcześniej stosuje się art. 385⁵ KC w brzmieniu dotychczasowym (art. 13 ustawy z 5 sierpnia 2025 r., Dz.U. 2025 poz. 1172). Takie samo oświadczenie przewidują art. 556⁴ § 2 i art. 556⁵ § 2 KC (rękojmia) oraz art. 7aa ust. 2 ustawy o prawach konsumenta.
+
+W umowie zawartej od tej daty z osobą fizyczną prowadzącą działalność sprawdź:
+1. **Czy charakter umowy wynika z jej treści.** Jeżeli nie wynika, sprawdź, czy osoba fizyczna złożyła drugiej stronie oświadczenie najpóźniej w chwili zawarcia umowy: w umowie, załącznikach, korespondencji, formularzu zawarcia umowy albo ustnie. Oświadczenie, że umowa nie ma charakteru zawodowego → włącz skan klauzul abuzywnych. Brak oświadczenia nie jest wadą umowy. Jeżeli z dostępnych informacji nie da się ustalić charakteru umowy → uwaga: zastosowanie ochrony wymaga wyjaśnienia, z listą brakujących informacji.
+2. **Czy oświadczenie jest zgodne z treścią umowy.** Ustawa przewiduje je na wypadek, gdy treść umowy nie rozstrzyga o jej charakterze. Oświadczenie sprzeczne z treścią umowy → uwaga.
+3. **Czy oświadczenie nie było warunkiem zawarcia umowy** (np. „umowę zawieramy wyłącznie z osobami, które oświadczą, że ma ona dla nich charakter zawodowy”, obowiązkowe pole w formularzu) → flaga. § 1¹ nie określa skutku naruszenia. Nie zakładaj automatycznie nieważności całej umowy; oceń skutek według przepisów ogólnych, w tym art. 58 KC.
+
 ## Test klauzuli generalnej + efekt kumulatywny
 
 Dla klauzul **granicznych** (nie oczywiste naruszenie, ale podejrzenie abuzywności / sprzeczności z zasadami współżycia) przeprowadź test pięciopunktowy. Podstawy — o **różnych funkcjach**: art. 3851 KC (abuzywność — konsument i art. 3855; skutek: brak związania klauzulą), art. 58 § 2 KC (nieważność postanowienia sprzecznego z zasadami współżycia), art. 3531 KC (granice kształtowania treści stosunku; przekroczenie → sankcja z art. 58). Art. 5 KC (nadużycie prawa) służy odmowie ochrony konkretnemu **sposobowi wykonywania** prawa, nie stwierdzaniu nieważności klauzuli — powołuj go w tej roli.
@@ -60,6 +67,6 @@ Dla klauzul **granicznych** (nie oczywiste naruszenie, ale podejrzenie abuzywno�
 ## Jak używać w audycie
 
 1. **Na wejściu** (przed oceną per-kategoria) — przebiegnij katalog bramki ius cogens. Trafienie → 🔴, bo to nieważność, nie ryzyko.
-2. Sprawdź **przesłanki art. 385⁵ KC** — jeśli są spełnione, włącz skan klauzul abuzywnych.
+2. Sprawdź **przesłanki art. 385⁵ KC** — jeśli są spełnione, włącz skan klauzul abuzywnych. Jeśli treść umowy nie rozstrzyga o jej charakterze, sprawdź oświadczenie z § 1¹.
 3. Klauzule graniczne → **test pięciopunktowy**, ze szczególnym naciskiem na krok 5 (efekt kumulatywny).
 4. Werdykt: klauzula nieważna z mocy prawa **zawsze** przesuwa werdykt-triage do 🟥 (reguła dysjunkcji w `workflows/audyt-ryzyk.md`).
